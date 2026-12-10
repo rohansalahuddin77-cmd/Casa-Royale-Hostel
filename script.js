@@ -160,7 +160,7 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   const floorplanImg = document.getElementById("floorplan-img");
   const zoneImages = {
-    all: "room-layout.jpg",
+    all: "room-plan.jpg",
     single: "layout-single.jpg",
     double: "layout-double.jpg",
     triple: "layout-triple.jpg",
@@ -169,7 +169,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (floorplanImg) {
     // If a zone image is missing, fall back to the full layout picture
     floorplanImg.addEventListener("error", () => {
-      if (!floorplanImg.src.endsWith("room-layout.jpg")) floorplanImg.src = "room-layout.jpg";
+      if (!floorplanImg.src.endsWith("room-plan.jpg")) floorplanImg.src = "room-plan.jpg";
     });
   }
   document.querySelectorAll("[data-zone]").forEach((btn) => {
