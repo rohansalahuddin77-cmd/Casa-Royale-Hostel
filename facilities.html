@@ -1,109 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore attached washrooms, shared kitchen, dining area, laundry, and room photos.">
-  <title>Facilities & Gallery | Casa Royale Hostel</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facilities and gallery | Casa Royale Hostel</title>
+<meta name="description" content="Facilities at Casa Royale Hostel: attached washrooms, kitchen, dining, laundry, lounge, Wi-Fi and security, with a photo gallery.">
+<meta name="theme-color" content="#0a3340">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("cr-theme");if(t){document.documentElement.setAttribute("data-theme",t)}}catch(e){}</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">
-        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
-        <span class="brand-text">
-          <strong>Casa Royale Hostel</strong>
-          <small>F-8/3, Islamabad</small>
-        </span>
-      </a>
-      <div class="header-controls">
-        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
-        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-      </div>
-      <nav id="primary-nav" aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="rooms.html">Rooms</a></li>
-          <li><a href="facilities.html" aria-current="page">Facilities &amp; Gallery</a></li>
-          <li><a href="rules.html">Rules &amp; FAQs</a></li>
-          <li><a href="enquiry.html">Enquire</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section data-reveal>
-      <span class="eyebrow">Campus Comfort &amp; Infrastructure</span>
-      <h1>Facilities and Photo Gallery</h1>
-      <h2>Core Hostel Facilities</h2>
-      <ul class="feature-list">
-        <li><strong>Attached Washroom with Every Room:</strong> Modern sanitary fittings, 24/7 water supply, and geyser heating in winter.</li>
-        <li><strong>Shared Kitchen:</strong> Equipped for tea, snacks, and light self-cooking with clean countertops and refrigeration.</li>
-        <li><strong>Dining Area:</strong> Spacious seating hall serving freshly prepared breakfast and dinner.</li>
-        <li><strong>Laundry Room:</strong> Dedicated washing machines and drying racks for residents.</li>
-      </ul>
-    </section>
-
-    <section data-reveal>
-      <h2>Interactive Visual Gallery</h2>
-      <p>Filter between real room photographs, room layout diagrams, and floor plans. Click any card to inspect full size.</p>
-      <div class="gallery-filters" role="group" aria-label="Filter gallery items">
-        <button type="button" class="mode-btn is-active" data-filter="all">All Media (6)</button>
-        <button type="button" class="mode-btn" data-filter="photo">Real Room Photos (2)</button>
-        <button type="button" class="mode-btn" data-filter="diagram">Room Diagrams (3)</button>
-        <button type="button" class="mode-btn" data-filter="plan">Floor Plan (1)</button>
-      </div>
-
-      <div class="cards gallery-grid" id="gallery-grid">
-        <figure class="card gallery-item" data-category="photo">
-          <img src="room-standard.jpg" alt="Standard private room photograph showing bed, window, and study desk" width="400" height="267">
-          <figcaption><strong>Standard Private Room (Photo):</strong> Quiet single-occupancy room with full study desk.</figcaption>
-        </figure>
-        <figure class="card gallery-item" data-category="photo">
-          <img src="room-studio.jpg" alt="Modern single studio photograph with daylight window and ergonomic workspace" width="400" height="400">
-          <figcaption><strong>Modern Single Studio (Photo):</strong> Sunlit studio with ergonomic chair and shelving.</figcaption>
-        </figure>
-        <figure class="card gallery-item" data-category="diagram">
-          <img src="room-single.svg" alt="Single room layout illustration" width="300" height="160">
-          <figcaption><strong>Single Room Schematic:</strong> 1 bed + attached bath layout.</figcaption>
-        </figure>
-        <figure class="card gallery-item" data-category="diagram">
-          <img src="room-double.svg" alt="Double-sharing room layout illustration" width="300" height="160">
-          <figcaption><strong>Double-Sharing Schematic:</strong> 2 beds + dual study stations.</figcaption>
-        </figure>
-        <figure class="card gallery-item" data-category="diagram">
-          <img src="room-triple.svg" alt="Triple-sharing room layout illustration" width="300" height="160">
-          <figcaption><strong>Triple-Sharing Schematic:</strong> 3 beds + spacious shared floor area.</figcaption>
-        </figure>
-        <figure class="card gallery-item" data-category="plan">
-          <img src="room-layout.jpg" alt="Complete hostel floor plan showing rooms and communal areas" width="400" height="280">
-          <figcaption><strong>Hostel Master Floor Plan:</strong> Complete overview of rooms, kitchen, dining, and laundry.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
-      <div class="modal-card">
-        <div class="modal-header">
-          <h3 id="lightbox-caption">Gallery Preview</h3>
-          <button type="button" class="modal-close" id="close-lightbox" aria-label="Close gallery preview">&times;</button>
-        </div>
-        <img id="lightbox-img" src="room-standard.jpg" alt="Enlarged gallery image">
-      </div>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
-      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
-    </div>
-  </footer>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html"><img src="images/logo-mark.svg" width="42" height="42" alt=""><span>Casa Royale<small>Student hostel · F-8</small></span></a>
+<nav class="nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html" aria-current="page">Facilities</a></li><li><a href="tour.html">360° Tour</a></li><li><a href="rules.html">Rules &amp; FAQs</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<div class="header-actions">
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="ico-moon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="ico-sun"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span></button>
+<a class="btn btn-primary btn-sm" href="enquiry.html">Enquire</a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="page-head">
+<div class="container">
+<p class="crumbs"><a href="index.html">Home</a> / Facilities</p>
+<h1>Facilities and gallery</h1>
+<p>What is included, and what it looks like. Select any photo to enlarge it.</p>
+</div>
+</section>
+<section class="section" aria-labelledby="fac-title"><div class="container">
+<div class="section-head"><span class="eyebrow">Included</span><h2 id="fac-title">Facilities for everyday life</h2><p class="lead">Each item below is part of your monthly rent unless marked optional on the Rooms page.</p></div>
+<div class="grid cols-3"><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div><h3>Attached washroom</h3><p>Every room has its own washroom with a shower and a hot-water geyser.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div><h3>Shared kitchen</h3><p>Fridge, four-burner hob, microwave and kettle. Open 6 am to 11 pm.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Dining area</h3><p>A dining table for eight with filtered drinking water close by.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg></div><h3>Laundry</h3><p>Two washing machines, a dryer, ironing board and a drying rack.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><h3>Visiting &amp; study lounge</h3><p>A comfortable place for guests, group study and quiet reading.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3>Study desks</h3><p>A desk, chair and lamp for every resident, near a window.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div><h3>Wi-Fi</h3><p>Fibre internet in every room and shared space (sample detail).</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Security</h3><p>Gate guard, CCTV in shared areas and a visitor register.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>Backup power</h3><p>An inverter keeps lights, fans and Wi-Fi on during load-shedding.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></div><h3>AC and fans</h3><p>Split air conditioner and a ceiling fan in every room.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3>Housekeeping</h3><p>Shared spaces are cleaned daily and rooms once a week.</p></div></div>
+</div></section>
+<section class="section tint" aria-labelledby="gal-title"><div class="container">
+<div class="section-head"><span class="eyebrow">Gallery</span><h2 id="gal-title">Photo gallery</h2><p class="lead">Images are 3D renders created by Team Nexus for this project. Swap in real photos once the hostel is ready to publish.</p></div>
+<div class="chips" id="gal-chips" role="group" aria-label="Filter photos"><button class="chip" type="button" data-cat="all" aria-pressed="true">All</button><button class="chip" type="button" data-cat="rooms" aria-pressed="false">Rooms</button><button class="chip" type="button" data-cat="washroom" aria-pressed="false">Washroom</button><button class="chip" type="button" data-cat="shared" aria-pressed="false">Shared spaces</button><button class="chip" type="button" data-cat="exterior" aria-pressed="false">Exterior</button></div>
+<p class="results-count" id="gal-count" aria-live="polite">Showing 10 photos</p>
+<div class="gallery" id="gallery"><button class="gallery-item" type="button" data-cat="exterior" data-full="images/exterior.jpg" data-caption="Front of the hostel with the teal stair tower and balconies"><img src="images/exterior-sm.jpg" width="1000" height="500" loading="lazy" decoding="async" alt="Front of the hostel with the teal stair tower and balconies"><span>Front of the hostel with the teal stair tower and balconies</span></button><button class="gallery-item" type="button" data-cat="rooms" data-full="images/room-single.jpg" data-caption="Single room: bed, desk and wardrobe"><img src="images/room-single-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Single room: bed, desk and wardrobe"><span>Single room: bed, desk and wardrobe</span></button><button class="gallery-item" type="button" data-cat="rooms" data-full="images/room-double.jpg" data-caption="Double-sharing room with a shared study table"><img src="images/room-double-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Double-sharing room with a shared study table"><span>Double-sharing room with a shared study table</span></button><button class="gallery-item" type="button" data-cat="rooms" data-full="images/room-triple.jpg" data-caption="Triple-sharing room, the largest of the three"><img src="images/room-triple-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Triple-sharing room, the largest of the three"><span>Triple-sharing room, the largest of the three</span></button><button class="gallery-item" type="button" data-cat="rooms" data-full="images/single-entrance.jpg" data-caption="Single room seen from the entrance"><img src="images/single-entrance-sm.jpg" width="465" height="400" loading="lazy" decoding="async" alt="Single room seen from the entrance"><span>Single room seen from the entrance</span></button><button class="gallery-item" type="button" data-cat="washroom" data-full="images/washroom.jpg" data-caption="Attached washroom with shower, toilet and tiled walls"><img src="images/washroom-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Attached washroom with shower, toilet and tiled walls"><span>Attached washroom with shower, toilet and tiled walls</span></button><button class="gallery-item" type="button" data-cat="shared" data-full="images/kitchen.jpg" data-caption="Shared kitchen with hob, fridge and counters"><img src="images/kitchen-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Shared kitchen with hob, fridge and counters"><span>Shared kitchen with hob, fridge and counters</span></button><button class="gallery-item" type="button" data-cat="shared" data-full="images/dining.jpg" data-caption="Dining area seating eight"><img src="images/dining-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Dining area seating eight"><span>Dining area seating eight</span></button><button class="gallery-item" type="button" data-cat="shared" data-full="images/laundry.jpg" data-caption="Laundry with washing machines and a drying rack"><img src="images/laundry-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Laundry with washing machines and a drying rack"><span>Laundry with washing machines and a drying rack</span></button><button class="gallery-item" type="button" data-cat="shared" data-full="images/lounge.jpg" data-caption="Visiting and study lounge"><img src="images/lounge-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Visiting and study lounge"><span>Visiting and study lounge</span></button></div>
+<p class="mt-2"><a class="btn btn-primary" href="tour.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> Explore every space in 360°</a></p>
+</div></section>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+<button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Close photo viewer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+<button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Previous photo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+<img id="lb-img" src="images/exterior-sm.jpg" width="1280" height="800" alt="">
+<p class="lb-cap" id="lb-cap"></p>
+<button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Next photo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+</div>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div><div class="footer-brand"><img src="images/logo-mark.svg" width="44" height="44" alt="">Casa Royale Hostel</div><p>Student rooms in F-8, Islamabad: single, double and triple-sharing, each with its own washroom.</p></div>
+<div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="tour.html">360° Tour</a></li><li><a href="rules.html">Rules &amp; FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="enquiry.html">Enquire</a></li></ul></div>
+<div><h2>Visit</h2><ul><li>House 12, Street 5, F-8/3, Islamabad</li><li>Office: 9 am – 8 pm daily</li><li>Visitors: 4 pm – 8 pm</li></ul></div>
+<div><h2>Contact</h2><ul><li><a href="tel:03000000000">0300-0000000</a></li><li><a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></li><li><a href="enquiry.html">Send an enquiry</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Team Nexus. Student project for CSC-114, Bahria University Islamabad. Not an official university website.</span><span>Address, prices and rules are sample details.</span></div>
+</div>
+</footer>
+<button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></button>
+<script src="js/main.js" defer></script>
+<script src="js/gallery.js" defer></script>
 </body>
 </html>

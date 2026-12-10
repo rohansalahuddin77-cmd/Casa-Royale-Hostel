@@ -1,142 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compare Single, Double-Sharing, and Triple-Sharing rooms and estimate semester fees.">
-  <title>Rooms | Casa Royale Hostel</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rooms and prices | Casa Royale Hostel</title>
+<meta name="description" content="Compare single, double and triple-sharing rooms at Casa Royale Hostel, filter by budget and estimate your monthly cost.">
+<meta name="theme-color" content="#0a3340">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("cr-theme");if(t){document.documentElement.setAttribute("data-theme",t)}}catch(e){}</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">
-        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
-        <span class="brand-text">
-          <strong>Casa Royale Hostel</strong>
-          <small>F-8/3, Islamabad</small>
-        </span>
-      </a>
-      <div class="header-controls">
-        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
-        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-      </div>
-      <nav id="primary-nav" aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="rooms.html" aria-current="page">Rooms</a></li>
-          <li><a href="facilities.html">Facilities &amp; Gallery</a></li>
-          <li><a href="rules.html">Rules &amp; FAQs</a></li>
-          <li><a href="enquiry.html">Enquire</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section data-reveal>
-      <span class="eyebrow">Transparent Pricing &amp; Specs</span>
-      <h1>Rooms &amp; Monthly Comparison</h1>
-      <p>Compare our three core room configurations. Every room comes furnished with beds, study desks, chairs, wardrobes, and an attached washroom.</p>
-
-      <div class="table-wrap">
-        <table>
-          <caption>Comparison of Casa Royale Hostel room types (Fall 2026 sample rates)</caption>
-          <thead>
-            <tr>
-              <th scope="col">Room Type</th>
-              <th scope="col">Residents</th>
-              <th scope="col">Washroom</th>
-              <th scope="col">Included Furniture</th>
-              <th scope="col">Monthly Price</th>
-              <th scope="col">Availability</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Single Room</th>
-              <td>1 Student</td>
-              <td>Attached Private</td>
-              <td>Single bed, study desk, chair, wardrobe</td>
-              <td>From PKR 15,000</td>
-              <td>Limited Seats</td>
-            </tr>
-            <tr>
-              <th scope="row">Double-Sharing Room</th>
-              <td>2 Students</td>
-              <td>Attached Private</td>
-              <td>2 beds, 2 study desks, 2 wardrobes</td>
-              <td>From PKR 25,000</td>
-              <td>Available</td>
-            </tr>
-            <tr>
-              <th scope="row">Triple-Sharing Room</th>
-              <td>3 Students</td>
-              <td>Attached Private</td>
-              <td>3 beds, 3 study desks, 3 lockers</td>
-              <td>From PKR 40,000</td>
-              <td>Available</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p><a class="btn btn-primary" href="enquiry.html">Ask About Room Availability</a></p>
-    </section>
-
-    <section class="calculator-section" id="fee-calculator" aria-labelledby="calc-heading" data-reveal>
-      <h2 id="calc-heading">Interactive Hostel Fee &amp; Semester Estimator</h2>
-      <p>Estimate your monthly and semester accommodation budget including optional meal and laundry plans.</p>
-      <div class="calc-grid">
-        <form id="fee-calc-form" class="calc-controls">
-          <p>
-            <label for="calc-room">Select Room Type</label>
-            <select id="calc-room" name="calc-room">
-              <option value="15000">Single Room (PKR 15,000 / month)</option>
-              <option value="25000">Double-Sharing Room (PKR 25,000 / month)</option>
-              <option value="40000">Triple-Sharing Room (PKR 40,000 / month)</option>
-            </select>
-          </p>
-          <p>
-            <label for="calc-months">Duration of Stay</label>
-            <select id="calc-months" name="calc-months">
-              <option value="1">1 Month (Standard Monthly)</option>
-              <option value="4" selected>1 Semester &ndash; 4 Months (5% Rent Discount)</option>
-              <option value="8">Academic Year &ndash; 8 Months (10% Rent Discount)</option>
-            </select>
-          </p>
-          <fieldset class="addon-group">
-            <legend>Optional Monthly Add-Ons</legend>
-            <label class="checkbox-row"><input type="checkbox" id="addon-mess" value="8000" checked> Hygienic 3-Time Mess Plan (+PKR 8,000/mo)</label>
-            <label class="checkbox-row"><input type="checkbox" id="addon-laundry" value="2000"> Weekly Laundry Service (+PKR 2,000/mo)</label>
-            <label class="checkbox-row"><input type="checkbox" id="addon-net" value="1500"> Dedicated High-Speed Desk Port (+PKR 1,500/mo)</label>
-          </fieldset>
-        </form>
-
-        <aside class="calc-summary" aria-live="polite">
-          <h3>Estimated Fee Breakdown</h3>
-          <dl class="summary-list">
-            <div><dt>Base Monthly Rent:</dt><dd id="out-base">PKR 15,000</dd></div>
-            <div><dt>Selected Add-Ons:</dt><dd id="out-addons">PKR 8,000 / mo</dd></div>
-            <div><dt>Duration Discount:</dt><dd id="out-discount">-PKR 3,000</dd></div>
-            <div><dt>Refundable Security (One-Time):</dt><dd id="out-security">PKR 10,000</dd></div>
-            <div class="summary-total"><dt>Estimated Total Payable:</dt><dd id="out-total">PKR 99,000</dd></div>
-          </dl>
-          <p class="calc-note">Figures are illustrative estimates for student budgeting; final invoices are confirmed at admission.</p>
-          <a class="btn btn-primary" href="enquiry.html">Proceed to Enquiry</a>
-        </aside>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
-      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
-    </div>
-  </footer>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html"><img src="images/logo-mark.svg" width="42" height="42" alt=""><span>Casa Royale<small>Student hostel · F-8</small></span></a>
+<nav class="nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html" aria-current="page">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="tour.html">360° Tour</a></li><li><a href="rules.html">Rules &amp; FAQs</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<div class="header-actions">
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="ico-moon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="ico-sun"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span></button>
+<a class="btn btn-primary btn-sm" href="enquiry.html">Enquire</a>
+<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="page-head">
+<div class="container">
+<p class="crumbs"><a href="index.html">Home</a> / Rooms</p>
+<h1>Rooms and prices</h1>
+<p>Compare the three room types, filter by budget and estimate your monthly cost.</p>
+</div>
+</section>
+<section class="section" aria-labelledby="find-title"><div class="container">
+<div class="section-head"><span class="eyebrow">Find your room</span><h2 id="find-title">Filter by type and budget</h2></div>
+<div class="filter-bar"><div><span class="filter-label" id="lbl-type">Room type</span><div class="chips" id="type-chips" role="group" aria-labelledby="lbl-type"><button class="chip" type="button" data-type="all" aria-pressed="true">All</button><button class="chip" type="button" data-type="single" aria-pressed="false">Single</button><button class="chip" type="button" data-type="double" aria-pressed="false">Double</button><button class="chip" type="button" data-type="triple" aria-pressed="false">Triple</button></div></div>
+<div><label for="budget">Maximum per resident</label><div class="budget-row"><input type="range" id="budget" min="10000" max="20000" step="500" value="20000"><output id="budget-out" for="budget">PKR 20,000</output></div></div>
+<div><label for="sort">Sort by</label><select id="sort"><option value="default">Recommended</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="beds">Most beds left</option></select></div></div>
+<p class="results-count" id="results-count" aria-live="polite">Showing 3 of 3 rooms</p>
+<div class="grid cols-3" id="room-grid"><article class="card room-card" data-type="single" data-price="15000" data-beds="2">
+<div class="media"><img src="images/room-single-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Single room with bed, desk, wardrobe and window"><span class="badge">Most private</span></div>
+<div class="card-body">
+<h3>Single room</h3>
+<ul class="room-meta"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 1 resident</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> 3.4 × 4.2 m (≈ 14 m²)</li></ul>
+<p>Your own room with a desk by the window. Best for quiet study and light sleepers.</p>
+<ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Private room</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Attached washroom</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Split AC and ceiling fan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Study desk and chair</li></ul>
+<p class="price">PKR 15,000 <small>per resident / month</small></p>
+<p class="mb-0"><span class="badge ok">2 beds left (sample)</span></p>
+<div class="room-actions"><a class="btn btn-primary btn-sm" href="tour.html#single"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> 360° view</a><a class="btn btn-outline btn-sm" href="enquiry.html?room=single">Enquire</a></div>
+</div>
+</article>
+<article class="card room-card" data-type="double" data-price="12500" data-beds="3">
+<div class="media"><img src="images/room-double-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Double-sharing room with bed, desk, wardrobe and window"><span class="badge">Most popular</span></div>
+<div class="card-body">
+<h3>Double-sharing room</h3>
+<ul class="room-meta"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 2 residents</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> 4.0 × 4.6 m (≈ 18 m²)</li></ul>
+<p>Share with one roommate. Two beds, a shared study table and plenty of space in between.</p>
+<ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Two beds with bedside tables</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Attached washroom</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Split AC and ceiling fan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Shared study table, two chairs</li></ul>
+<p class="price">PKR 12,500 <small>per resident / month</small></p>
+<p class="mb-0"><span class="badge ok">3 beds left (sample)</span></p>
+<div class="room-actions"><a class="btn btn-primary btn-sm" href="tour.html#double"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> 360° view</a><a class="btn btn-outline btn-sm" href="enquiry.html?room=double">Enquire</a></div>
+</div>
+</article>
+<article class="card room-card" data-type="triple" data-price="11000" data-beds="1">
+<div class="media"><img src="images/room-triple-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Triple-sharing room with bed, desk, wardrobe and window"><span class="badge">Best value</span></div>
+<div class="card-body">
+<h3>Triple-sharing room</h3>
+<ul class="room-meta"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 3 residents</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> 4.8 × 5.2 m (≈ 25 m²)</li></ul>
+<p>The lowest price per resident. A big, bright room for three friends or classmates.</p>
+<ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Three beds</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Attached washroom</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Split AC and ceiling fan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Study table for two plus extra desk</li></ul>
+<p class="price">PKR 11,000 <small>per resident / month</small></p>
+<p class="mb-0"><span class="badge ok">1 bed left (sample)</span></p>
+<div class="room-actions"><a class="btn btn-primary btn-sm" href="tour.html#triple"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> 360° view</a><a class="btn btn-outline btn-sm" href="enquiry.html?room=triple">Enquire</a></div>
+</div>
+</article>
+</div>
+<div class="empty-state" id="empty-state" hidden><h3>No rooms match these filters</h3><p>Try a higher budget or choose “All”.</p><button class="btn btn-outline btn-sm" type="button" id="reset-filters">Reset filters</button></div>
+</div></section>
+<section class="section tint" aria-labelledby="cmp-title"><div class="container">
+<div class="section-head"><span class="eyebrow">Side by side</span><h2 id="cmp-title">Room comparison</h2></div>
+<div class="table-wrap"><table class="compare" id="compare"><caption>Comparison of room types (sample prices, per month)</caption><thead><tr><th scope="col">Room type</th><th scope="col">Residents</th><th scope="col">Size</th><th scope="col">Washroom</th><th scope="col">Per resident</th><th scope="col">Per room</th><th scope="col">Beds left</th></tr></thead><tbody><tr data-type="single"><th scope="row">Single room</th><td>1</td><td>3.4 × 4.2 m (≈ 14 m²)</td><td>Attached</td><td>PKR 15,000</td><td>PKR 15,000</td><td>2</td></tr><tr data-type="double"><th scope="row">Double-sharing room</th><td>2</td><td>4.0 × 4.6 m (≈ 18 m²)</td><td>Attached</td><td>PKR 12,500</td><td>PKR 25,000</td><td>3</td></tr><tr data-type="triple"><th scope="row">Triple-sharing room</th><td>3</td><td>4.8 × 5.2 m (≈ 25 m²)</td><td>Attached</td><td>PKR 11,000</td><td>PKR 33,000</td><td>1</td></tr></tbody></table></div>
+<p class="map-note">Cheapest per resident: triple-sharing room. Most private: single room. All prices are sample details.</p>
+</div></section>
+<section class="section" aria-labelledby="calc-title"><div class="container">
+<div class="section-head"><span class="eyebrow">Cost estimator</span><h2 id="calc-heading">What will it cost?</h2><p class="lead">Choose your room, length of stay and extras. The estimate updates as you type.</p></div>
+<div class="calc"><form class="calc-form" id="calc-form" novalidate><h3 id="calc-title">Your choices</h3>
+<div class="field"><span class="lbl" id="lbl-room">Room type</span><div class="radio-cards" role="radiogroup" aria-labelledby="lbl-room"><label><input type="radio" name="room" value="single" checked><span>Single<small>PKR 15,000</small></span></label><label><input type="radio" name="room" value="double"><span>Double<small>PKR 12,500</small></span></label><label><input type="radio" name="room" value="triple"><span>Triple<small>PKR 11,000</small></span></label></div></div>
+<div class="field"><label for="calc-months">Length of stay (1 to 12 months)</label><input type="number" id="calc-months" name="months" min="1" max="12" value="6" inputmode="numeric" aria-describedby="calc-months-err"><p class="error" id="calc-months-err" aria-live="polite"></p></div>
+<div class="field"><label for="calc-meals">Meal plan</label><select id="calc-meals"><option value="none">No meals</option><option value="breakfast">Breakfast only (+PKR 6,000)</option><option value="two">Lunch and dinner (+PKR 11,000)</option><option value="three">All three meals (+PKR 15,000)</option></select></div>
+<div class="checkbox"><input type="checkbox" id="calc-wash"><label for="calc-wash">Wash-and-iron service (+PKR 2,000 / month)</label></div>
+<div class="checkbox"><input type="checkbox" id="calc-ac"><label for="calc-ac">Air-conditioner charge, summer months (+PKR 3,000 / month)</label></div></form>
+<div class="calc-out" aria-live="polite"><h3>Your estimate</h3><p class="mb-0">Per month</p><p class="calc-total" id="calc-monthly">PKR 15,000</p><dl id="calc-breakdown"></dl><p class="mt-2"><a class="btn btn-primary" id="calc-enquire" href="enquiry.html">Send this estimate with my enquiry</a></p></div></div>
+<p class="map-note">Estimate only. The deposit equals one month’s rent and is refundable. The admission fee is PKR 5,000, paid once. The AC charge is applied to every month as a worst case.</p>
+</div></section>
+<section class="section tint" aria-labelledby="inc-title"><div class="container split"><div><h2 id="inc-title">Included in every room</h2><ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Attached washroom with shower and hot-water geyser</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Bed, mattress, pillow and bedside table</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Study desk, chair and lamp for each resident</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Wardrobe, ceiling fan and split air conditioner</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Wi-Fi, water and electricity for lights and fans</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Use of the kitchen, dining area, laundry and lounge</li></ul></div><div class="notice"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg><span>All prices, availability and charges on this page are sample details chosen for a student project. They must be confirmed with hostel management before real use.</span></div></div></section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div><div class="footer-brand"><img src="images/logo-mark.svg" width="44" height="44" alt="">Casa Royale Hostel</div><p>Student rooms in F-8, Islamabad: single, double and triple-sharing, each with its own washroom.</p></div>
+<div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="tour.html">360° Tour</a></li><li><a href="rules.html">Rules &amp; FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="enquiry.html">Enquire</a></li></ul></div>
+<div><h2>Visit</h2><ul><li>House 12, Street 5, F-8/3, Islamabad</li><li>Office: 9 am – 8 pm daily</li><li>Visitors: 4 pm – 8 pm</li></ul></div>
+<div><h2>Contact</h2><ul><li><a href="tel:03000000000">0300-0000000</a></li><li><a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></li><li><a href="enquiry.html">Send an enquiry</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 Team Nexus. Student project for CSC-114, Bahria University Islamabad. Not an official university website.</span><span>Address, prices and rules are sample details.</span></div>
+</div>
+</footer>
+<button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></button>
+<script src="js/main.js" defer></script>
+<script src="js/rooms.js" defer></script>
+<script src="js/calculator.js" defer></script>
 </body>
 </html>
