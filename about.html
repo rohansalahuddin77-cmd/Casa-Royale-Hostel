@@ -1,28 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Casa Royale Hostel: single, double and triple-sharing rooms for students in Islamabad.">
-<title>About | Casa Royale Hostel</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn about Casa Royale Hostel in Sector F-8/3 Islamabad, floor plan, and student facilities.">
+  <title>About | Casa Royale Hostel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-<a class="brand" href="index.html"><img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40"><span>Casa Royale Hostel</span></a>
-<nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities & Gallery</a></li><li><a href="rules.html">Rules & FAQs</a></li><li><a href="enquiry.html">Enquire</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-</header>
-<main id="main">
-<section><h1>About Casa Royale Hostel</h1>
-<p>Casa Royale Hostel is a student hostel that offers three room types, a shared kitchen, a dining area and a laundry. This website gathers the main information for students and parents in one place.</p>
-<p>Prices, address and availability are added after confirmation with hostel management.</p></section>
-<section><h2>Hostel layout</h2>
-<figure><img src="room-layout.jpg" alt="Floor plan showing single, double and triple rooms with washrooms, kitchen, dining area and laundry" width="600"><figcaption>Floor plan of the hostel.</figcaption></figure></section>
-<aside class="note"><h2>Who it is for</h2><ul class="list"><li>Students looking for accommodation</li><li>Parents and guardians comparing options</li></ul></aside>
-</main>
-<footer class="site-footer">
-<p>Casa Royale Hostel | Address: House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: casahostel347@gmail.com</p>
-<p>&copy; 2026 Team Nexus. Student project for CSC-114, Bahria University. Not an official university website.</p>
-</footer>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
+        <span class="brand-text">
+          <strong>Casa Royale Hostel</strong>
+          <small>F-8/3, Islamabad</small>
+        </span>
+      </a>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="facilities.html">Facilities &amp; Gallery</a></li>
+          <li><a href="rules.html">Rules &amp; FAQs</a></li>
+          <li><a href="enquiry.html">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-reveal>
+      <span class="eyebrow">Who We Are</span>
+      <h1>About Casa Royale Hostel</h1>
+      <p>Casa Royale Hostel is a dedicated student residence located in Sector F-8/3, Islamabad. Designed specifically for university students and reviewed with parents in mind, our facility brings together private attached-bath rooms, a hygienic shared kitchen, a bright dining area, and an on-site laundry under one roof.</p>
+      <p>This website centralizes all room specifications, monthly pricing, rules, and online enquiries so students from out of town and their families can make informed decisions without delays. <em>Note: Address, sample rates, and rules are case-study parameters created for CSC-114 and are confirmed with management prior to commercial launch.</em></p>
+    </section>
+
+    <section data-reveal>
+      <h2>Interactive Hostel Floor Plan</h2>
+      <p>Select a zone below to highlight its role in the hostel layout (drawn in draw.io by Team Nexus).</p>
+      <div class="zone-buttons" role="group" aria-label="Floor plan zone highlights">
+        <button type="button" class="mode-btn is-active" data-zone="all">Full Layout</button>
+        <button type="button" class="mode-btn" data-zone="single">Single Room</button>
+        <button type="button" class="mode-btn" data-zone="double">Double-Sharing</button>
+        <button type="button" class="mode-btn" data-zone="triple">Triple-Sharing</button>
+        <button type="button" class="mode-btn" data-zone="shared">Kitchen, Dining &amp; Laundry</button>
+      </div>
+      <div class="zone-info-box" id="zone-info" aria-live="polite">
+        <strong>Full Hostel Layout:</strong> Three residential room wings (Single, Double-Sharing, Triple-Sharing), each connected directly to its own private washroom, alongside three communal utility zones: Kitchen, Dining Area, and Laundry.
+      </div>
+      <figure class="floorplan-figure">
+        <img src="room-layout.jpg" alt="Floor plan showing single, double and triple rooms with washrooms, kitchen, dining area and laundry" width="680">
+        <figcaption>Architectural block floor plan of Casa Royale Hostel showing private attached washrooms and communal facilities.</figcaption>
+      </figure>
+    </section>
+
+    <aside class="note" data-reveal>
+      <h2>Who Casa Royale Hostel Serves</h2>
+      <ul class="list">
+        <li><strong>Undergraduate &amp; Graduate Students:</strong> Seeking a peaceful, disciplined study environment near Islamabad campuses.</li>
+        <li><strong>Parents &amp; Guardians:</strong> Comparing transparent room tiers, security standards, and verified facilities.</li>
+        <li><strong>Hostel Administration:</strong> Reviewing structured student enquiries efficiently.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
+      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
+    </div>
+  </footer>
 </body>
 </html>

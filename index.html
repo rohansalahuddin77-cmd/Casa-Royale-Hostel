@@ -1,36 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Casa Royale Hostel: single, double and triple-sharing rooms for students in Islamabad.">
-<title>Home | Casa Royale Hostel</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Casa Royale Hostel: single, double and triple-sharing rooms for students in Islamabad.">
+  <title>Home | Casa Royale Hostel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-<a class="brand" href="index.html"><img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40"><span>Casa Royale Hostel</span></a>
-<nav aria-label="Main navigation"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities & Gallery</a></li><li><a href="rules.html">Rules & FAQs</a></li><li><a href="enquiry.html">Enquire</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-</header>
-<main id="main">
-<section class="hero" id="hero">
-<div><h1>A calm, shared home near your studies</h1>
-<p>Casa Royale Hostel offers single, double-sharing and triple-sharing rooms for students in Islamabad, each with its own washroom.</p>
-<a class="btn" href="rooms.html">Compare rooms</a></div>
-<img src="hero.svg" alt="Illustration of the hostel building" width="420" height="300">
-</section>
-<section id="preview"><h2>Room options</h2>
-<div class="cards">
-<article class="card"><img src="room-single.svg" alt="Illustration of a single room with one bed" width="300" height="160"><h3>Single room</h3><p>One resident, private washroom.</p></article>
-<article class="card"><img src="room-double.svg" alt="Illustration of a double-sharing room with two beds" width="300" height="160"><h3>Double-sharing room</h3><p>Two residents, private washroom.</p></article>
-<article class="card"><img src="room-triple.svg" alt="Illustration of a triple-sharing room with three beds" width="300" height="160"><h3>Triple-sharing room</h3><p>Three residents, private washroom.</p></article>
-</div></section>
-<section id="highlights"><h2>Shared facilities</h2>
-<ul class="list"><li>Kitchen</li><li>Dining area</li><li>Laundry</li></ul></section>
-</main>
-<footer class="site-footer">
-<p>Casa Royale Hostel | Address: House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: casahostel347@gmail.com</p>
-<p>&copy; 2026 Team Nexus. Student project for CSC-114, Bahria University. Not an official university website.</p>
-</footer>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
+        <span class="brand-text">
+          <strong>Casa Royale Hostel</strong>
+          <small>F-8/3, Islamabad</small>
+        </span>
+      </a>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="facilities.html">Facilities &amp; Gallery</a></li>
+          <li><a href="rules.html">Rules &amp; FAQs</a></li>
+          <li><a href="enquiry.html">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="editorial-hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-copy animate-fade-up">
+        <span class="eyebrow">Student Living in Sector F-8/3, Islamabad</span>
+        <h1 id="hero-heading">From Arrival To Belonging</h1>
+        <p class="hero-lead">A calm, well-managed student residence near Islamabad&rsquo;s leading universities. Casa Royale Hostel offers single, double-sharing, and triple-sharing rooms&mdash;each with an attached washroom, high-speed study spaces, and vibrant community life.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#room-explorer">Explore 3D Room Tours</a>
+          <a class="btn btn-outline" href="rooms.html#fee-calculator">Calculate Monthly Fee</a>
+        </div>
+        <ul class="hero-badges" aria-label="Key hostel highlights">
+          <li><strong>3</strong> Room Tiers</li>
+          <li><strong>100%</strong> Attached Washrooms</li>
+          <li><strong>24/7</strong> Security &amp; Backup Power</li>
+        </ul>
+      </div>
+
+      <div class="hero-collage animate-fade-up delay-1" aria-label="Student community and hostel room collage">
+        <figure class="collage-main-card">
+          <img src="collage-banner.jpg" alt="Editorial student community collage banner reading From Arrival To Belonging" width="800" height="254">
+          <figcaption>Community life and shared moments at Casa Royale Hostel</figcaption>
+        </figure>
+        <div class="collage-subgrid">
+          <figure class="collage-tile float-slow">
+            <img src="room-standard.jpg" alt="Standard private room with warm bedding and wooden study desk" width="400" height="267">
+            <figcaption>Standard Private Room</figcaption>
+          </figure>
+          <figure class="collage-tile float-delayed">
+            <img src="room-studio.jpg" alt="Bright modern single studio with large window and ergonomic study chair" width="400" height="400">
+            <figcaption>Modern Single Studio</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="room-showcase" id="room-explorer" aria-labelledby="explorer-heading" data-reveal>
+      <div class="section-head-center">
+        <span class="eyebrow">Interactive Space Preview</span>
+        <h2 id="explorer-heading">YOUR HOME BASE: EXPLORE OUR ROOMS</h2>
+        <p class="section-sub">Interactive 3D Walkthroughs &amp; Animated Room Tours &mdash; Hover, switch view modes, or click hotspots to inspect our spaces.</p>
+        <div class="tour-mode-bar" role="group" aria-label="Room preview display modes">
+          <button type="button" class="mode-btn is-active" data-tour-mode="animated" aria-pressed="true">Animated Tours</button>
+          <button type="button" class="mode-btn" data-tour-mode="360" aria-pressed="false">360&deg; Views</button>
+          <button type="button" class="mode-btn" data-tour-mode="details" aria-pressed="false">Room Details</button>
+        </div>
+      </div>
+
+      <div class="tour-grid" id="tour-cards-container">
+        <article class="tour-card" data-room-id="standard">
+          <div class="tour-media">
+            <img src="room-standard.jpg" alt="Standard Private Room with single bed, study desk, and window blind" width="547" height="365">
+            <span class="tour-pill tour-pill-left">+ ANIMATED 3D TOUR</span>
+            <span class="tour-pill tour-pill-right">360&deg; INTERACTIVE</span>
+
+            <button type="button" class="hotspot hs-bed" data-spot-title="Cozy Single Bed" data-spot-desc="Orthopedic mattress, wooden headboard, and fresh linen set.">
+              <span class="hs-dot"></span><span class="hs-label">Cozy Single Bed</span>
+            </button>
+            <button type="button" class="hotspot hs-desk" data-spot-title="Dedicated Study Desk" data-spot-desc="Full-width timber desk with drawer storage, task chair, and power sockets.">
+              <span class="hs-dot"></span><span class="hs-label">Dedicated Study Desk</span>
+            </button>
+
+            <div class="tour-overlay-bar">
+              <div>
+                <h3>STANDARD PRIVATE ROOM</h3>
+                <p>Comfortable &bull; Quiet &bull; Fully Furnished &bull; PKR 15,000/mo</p>
+              </div>
+              <button type="button" class="btn btn-sm open-3d-btn" data-room="standard">Launch Tour</button>
+            </div>
+          </div>
+          <div class="tour-detail-drawer">
+            <p><strong>Dimensions:</strong> 12 ft &times; 10 ft &bull; <strong>Washroom:</strong> Private Attached &bull; <strong>Occupancy:</strong> 1 Student</p>
+          </div>
+        </article>
+
+        <article class="tour-card" data-room-id="studio">
+          <div class="tour-media">
+            <img src="room-studio.jpg" alt="Modern Single Studio with floor-to-ceiling daylight window, ergonomic chair, and shelving" width="447" height="447">
+            <span class="tour-pill tour-pill-left">+ DAYLIGHT STUDIO</span>
+            <span class="tour-pill tour-pill-right">360&deg; INTERACTIVE</span>
+
+            <button type="button" class="hotspot hs-window" data-spot-title="Natural Daylight" data-spot-desc="Floor-to-ceiling insulated window overlooking green courtyard trees.">
+              <span class="hs-dot"></span><span class="hs-label">Natural Daylight</span>
+            </button>
+            <button type="button" class="hotspot hs-chair" data-spot-title="Ergonomic Workspace" data-spot-desc="Mesh swivel study chair, wide white workstation, and overhead book shelving.">
+              <span class="hs-dot"></span><span class="hs-label">Ergonomic Workspace</span>
+            </button>
+
+            <div class="tour-overlay-bar">
+              <div>
+                <h3>MODERN SINGLE STUDIO</h3>
+                <p>Bright &bull; Natural Light &bull; Dedicated Desk &bull; PKR 18,000/mo</p>
+              </div>
+              <button type="button" class="btn btn-sm open-3d-btn" data-room="studio">Launch Tour</button>
+            </div>
+          </div>
+          <div class="tour-detail-drawer">
+            <p><strong>Dimensions:</strong> 14 ft &times; 11 ft &bull; <strong>Washroom:</strong> Private Attached &bull; <strong>Occupancy:</strong> 1 Student</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="hotspot-readout" id="hotspot-readout" aria-live="polite">
+        <strong>Tip:</strong> Click any pulsing pin on a room photo to inspect furniture &amp; layout details, or click <em>Launch Tour</em> for a 3D pan-and-zoom walkthrough.
+      </div>
+
+      <div class="center-cta">
+        <a class="btn btn-primary" href="rooms.html">Compare All Room Tiers &rarr;</a>
+        <a class="btn btn-outline" href="enquiry.html">Book Your Room</a>
+      </div>
+    </section>
+
+    <section id="preview" data-reveal>
+      <h2>All Accommodation Options</h2>
+      <p>Every room tier includes an attached tiled washroom, high-speed Wi-Fi access, and full access to shared hostel spaces.</p>
+      <div class="cards">
+        <article class="card">
+          <img src="room-single.svg" alt="Illustration of a single room with one bed" width="300" height="160">
+          <h3>Single Room</h3>
+          <p>One resident, private attached washroom, study desk, and wardrobe. <strong>From PKR 15,000/mo</strong>.</p>
+        </article>
+        <article class="card">
+          <img src="room-double.svg" alt="Illustration of a double-sharing room with two beds" width="300" height="160">
+          <h3>Double-Sharing Room</h3>
+          <p>Two residents, individual beds and study desks, private attached washroom. <strong>From PKR 25,000/mo</strong>.</p>
+        </article>
+        <article class="card">
+          <img src="room-triple.svg" alt="Illustration of a triple-sharing room with three beds" width="300" height="160">
+          <h3>Triple-Sharing Room</h3>
+          <p>Three residents, spacious layout with attached washroom and storage lockers. <strong>From PKR 40,000/mo</strong>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="highlights" data-reveal>
+      <h2>Shared Facilities &amp; Daily Comfort</h2>
+      <ul class="feature-list">
+        <li><strong>Shared Kitchen:</strong> Clean induction &amp; gas cooking counters, microwave, and filtered drinking water.</li>
+        <li><strong>Dining Area:</strong> Ventilated communal dining hall with hygienic meal service options.</li>
+        <li><strong>Automated Laundry:</strong> Dedicated washing and drying zone with scheduled weekly slots.</li>
+        <li><strong>Quiet Study Environment:</strong> Uninterrupted power backup and fiber internet across all floors.</li>
+      </ul>
+    </section>
+
+    <div class="modal-backdrop" id="tour-modal" role="dialog" aria-modal="true" aria-labelledby="modal-room-title" hidden>
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3 id="modal-room-title">3D Room Walkthrough</h3>
+          <button type="button" class="modal-close" id="close-tour-modal" aria-label="Close 3D room tour">&times;</button>
+        </div>
+        <div class="tour-stage" id="tour-stage">
+          <img id="modal-room-img" src="room-standard.jpg" alt="3D interactive view of selected hostel room">
+        </div>
+        <div class="tour-controls">
+          <button type="button" class="btn btn-sm" id="pan-left">Pan Left</button>
+          <button type="button" class="btn btn-sm" id="pan-right">Pan Right</button>
+          <button type="button" class="btn btn-sm" id="zoom-toggle">Toggle Zoom</button>
+          <button type="button" class="btn btn-outline btn-sm" id="reset-view">Reset</button>
+        </div>
+        <p id="modal-room-desc" class="modal-desc"></p>
+        <div class="modal-footer">
+          <a href="enquiry.html" class="btn btn-primary">Enquire About This Room</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
+      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
+    </div>
+  </footer>
 </body>
 </html>

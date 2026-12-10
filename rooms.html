@@ -1,32 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Casa Royale Hostel: single, double and triple-sharing rooms for students in Islamabad.">
-<title>Rooms | Casa Royale Hostel</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare Single, Double-Sharing, and Triple-Sharing rooms and estimate semester fees.">
+  <title>Rooms | Casa Royale Hostel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-<a class="brand" href="index.html"><img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40"><span>Casa Royale Hostel</span></a>
-<nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html" aria-current="page">Rooms</a></li><li><a href="facilities.html">Facilities & Gallery</a></li><li><a href="rules.html">Rules & FAQs</a></li><li><a href="enquiry.html">Enquire</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-</header>
-<main id="main">
-<section><h1>Rooms</h1><p>Compare the three room types.</p>
-<div class="table-wrap"><table>
-<caption>Comparison of room types</caption>
-<thead><tr><th scope="col">Room type</th><th scope="col">Residents</th><th scope="col">Washroom</th><th scope="col">Monthly price</th><th scope="col">Availability</th></tr></thead>
-<tbody>
-<tr><th scope="row">Single room</th><td>1</td><td>Attached</td><td>From PKR 15,000</td><td>Ask us</td></tr>
-<tr><th scope="row">Double-sharing room</th><td>2</td><td>Attached</td><td>From PKR 25,000</td><td>Ask us</td></tr>
-<tr><th scope="row">Triple-sharing room</th><td>3</td><td>Attached</td><td>From PKR 40,000</td><td>Ask us</td></tr>
-</tbody></table></div>
-<p><a class="btn" href="enquiry.html">Ask about a room</a></p></section>
-</main>
-<footer class="site-footer">
-<p>Casa Royale Hostel | Address: House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: casahostel347@gmail.com</p>
-<p>&copy; 2026 Team Nexus. Student project for CSC-114, Bahria University. Not an official university website.</p>
-</footer>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
+        <span class="brand-text">
+          <strong>Casa Royale Hostel</strong>
+          <small>F-8/3, Islamabad</small>
+        </span>
+      </a>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html" aria-current="page">Rooms</a></li>
+          <li><a href="facilities.html">Facilities &amp; Gallery</a></li>
+          <li><a href="rules.html">Rules &amp; FAQs</a></li>
+          <li><a href="enquiry.html">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-reveal>
+      <span class="eyebrow">Transparent Pricing &amp; Specs</span>
+      <h1>Rooms &amp; Monthly Comparison</h1>
+      <p>Compare our three core room configurations. Every room comes furnished with beds, study desks, chairs, wardrobes, and an attached washroom.</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>Comparison of Casa Royale Hostel room types (Fall 2026 sample rates)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Room Type</th>
+              <th scope="col">Residents</th>
+              <th scope="col">Washroom</th>
+              <th scope="col">Included Furniture</th>
+              <th scope="col">Monthly Price</th>
+              <th scope="col">Availability</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Single Room</th>
+              <td>1 Student</td>
+              <td>Attached Private</td>
+              <td>Single bed, study desk, chair, wardrobe</td>
+              <td>From PKR 15,000</td>
+              <td>Limited Seats</td>
+            </tr>
+            <tr>
+              <th scope="row">Double-Sharing Room</th>
+              <td>2 Students</td>
+              <td>Attached Private</td>
+              <td>2 beds, 2 study desks, 2 wardrobes</td>
+              <td>From PKR 25,000</td>
+              <td>Available</td>
+            </tr>
+            <tr>
+              <th scope="row">Triple-Sharing Room</th>
+              <td>3 Students</td>
+              <td>Attached Private</td>
+              <td>3 beds, 3 study desks, 3 lockers</td>
+              <td>From PKR 40,000</td>
+              <td>Available</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a class="btn btn-primary" href="enquiry.html">Ask About Room Availability</a></p>
+    </section>
+
+    <section class="calculator-section" id="fee-calculator" aria-labelledby="calc-heading" data-reveal>
+      <h2 id="calc-heading">Interactive Hostel Fee &amp; Semester Estimator</h2>
+      <p>Estimate your monthly and semester accommodation budget including optional meal and laundry plans.</p>
+      <div class="calc-grid">
+        <form id="fee-calc-form" class="calc-controls">
+          <p>
+            <label for="calc-room">Select Room Type</label>
+            <select id="calc-room" name="calc-room">
+              <option value="15000">Single Room (PKR 15,000 / month)</option>
+              <option value="25000">Double-Sharing Room (PKR 25,000 / month)</option>
+              <option value="40000">Triple-Sharing Room (PKR 40,000 / month)</option>
+            </select>
+          </p>
+          <p>
+            <label for="calc-months">Duration of Stay</label>
+            <select id="calc-months" name="calc-months">
+              <option value="1">1 Month (Standard Monthly)</option>
+              <option value="4" selected>1 Semester &ndash; 4 Months (5% Rent Discount)</option>
+              <option value="8">Academic Year &ndash; 8 Months (10% Rent Discount)</option>
+            </select>
+          </p>
+          <fieldset class="addon-group">
+            <legend>Optional Monthly Add-Ons</legend>
+            <label class="checkbox-row"><input type="checkbox" id="addon-mess" value="8000" checked> Hygienic 3-Time Mess Plan (+PKR 8,000/mo)</label>
+            <label class="checkbox-row"><input type="checkbox" id="addon-laundry" value="2000"> Weekly Laundry Service (+PKR 2,000/mo)</label>
+            <label class="checkbox-row"><input type="checkbox" id="addon-net" value="1500"> Dedicated High-Speed Desk Port (+PKR 1,500/mo)</label>
+          </fieldset>
+        </form>
+
+        <aside class="calc-summary" aria-live="polite">
+          <h3>Estimated Fee Breakdown</h3>
+          <dl class="summary-list">
+            <div><dt>Base Monthly Rent:</dt><dd id="out-base">PKR 15,000</dd></div>
+            <div><dt>Selected Add-Ons:</dt><dd id="out-addons">PKR 8,000 / mo</dd></div>
+            <div><dt>Duration Discount:</dt><dd id="out-discount">-PKR 3,000</dd></div>
+            <div><dt>Refundable Security (One-Time):</dt><dd id="out-security">PKR 10,000</dd></div>
+            <div class="summary-total"><dt>Estimated Total Payable:</dt><dd id="out-total">PKR 99,000</dd></div>
+          </dl>
+          <p class="calc-note">Figures are illustrative estimates for student budgeting; final invoices are confirmed at admission.</p>
+          <a class="btn btn-primary" href="enquiry.html">Proceed to Enquiry</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
+      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
+    </div>
+  </footer>
 </body>
 </html>
