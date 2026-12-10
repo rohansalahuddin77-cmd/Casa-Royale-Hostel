@@ -4,10 +4,10 @@
    ========================================================================== */
 
 :root {
-  --teal: #0f4c5c;
-  --teal-dark: #09323d;
-  --amber: #f2a541;
-  --amber-hover: #ffc069;
+  --teal: #0B1325;
+  --teal-dark: #060b17;
+  --amber: #F2B53A;
+  --amber-hover: #f7c867;
   --bg: #f6f8f9;
   --surface: #ffffff;
   --ink: #17262b;
@@ -18,11 +18,11 @@
 }
 
 body.comfort-dark {
-  --bg: #101b1f;
-  --surface: #17262b;
+  --bg: #0B1325;
+  --surface: #131d36;
   --ink: #eef4f6;
   --muted: #b4c6cc;
-  --line: #294149;
+  --line: #26324f;
   --shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
 }
 
@@ -53,7 +53,7 @@ h1, h2, h3 {
 body.comfort-dark h1,
 body.comfort-dark h2,
 body.comfort-dark h3 {
-  color: #7ad3e6;
+  color: #A9CDBE;
 }
 
 h1 { font-size: 2.2rem; }
@@ -61,7 +61,7 @@ h2 { font-size: 1.6rem; }
 h3 { font-size: 1.2rem; }
 
 a { color: var(--teal); }
-body.comfort-dark a { color: #7ad3e6; }
+body.comfort-dark a { color: #A9CDBE; }
 
 img {
   max-width: 100%;
@@ -250,8 +250,8 @@ body.comfort-dark .eyebrow {
 }
 
 body.comfort-dark .btn-outline {
-  color: #7ad3e6;
-  border-color: #7ad3e6;
+  color: #A9CDBE;
+  border-color: #A9CDBE;
 }
 
 .btn-outline:hover {
@@ -748,7 +748,7 @@ legend {
 }
 
 body.comfort-dark legend {
-  color: #7ad3e6;
+  color: #A9CDBE;
 }
 
 label {
