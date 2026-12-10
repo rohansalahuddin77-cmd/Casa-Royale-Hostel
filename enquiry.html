@@ -1,79 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Enquire | Casa Royale Hostel</title>
-<meta name="description" content="Send an enquiry to Casa Royale Hostel: choose a room type, a move-in date and send your questions.">
-<meta name="theme-color" content="#0a3340">
-<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css">
-<script>try{var t=localStorage.getItem("cr-theme");if(t){document.documentElement.setAttribute("data-theme",t)}}catch(e){}</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Submit an online room availability enquiry for Casa Royale Hostel Islamabad.">
+  <title>Enquire | Casa Royale Hostel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<header class="site-header">
-<div class="container header-inner">
-<a class="brand" href="index.html"><img src="images/logo-mark.svg" width="42" height="42" alt=""><span>Casa Royale<small>Student hostel · F-8</small></span></a>
-<nav class="nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="tour.html">360° Tour</a></li><li><a href="rules.html">Rules &amp; FAQs</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-<div class="header-actions">
-<button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="ico-moon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="ico-sun"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span></button>
-<a class="btn btn-primary btn-sm" href="enquiry.html" aria-current="page">Enquire</a>
-<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
-</div>
-</div>
-</header>
-<main id="main">
-<section class="page-head">
-<div class="container">
-<p class="crumbs"><a href="index.html">Home</a> / Enquire</p>
-<h1>Enquire about a room</h1>
-<p>Tell us what you need. We check your answers here in your browser, then open a ready-to-send email.</p>
-</div>
-</section>
-<section class="section" aria-labelledby="form-title"><div class="container split form-split">
-<div id="form-wrap">
-<div class="error-summary" id="error-summary" role="alert" tabindex="-1" hidden><h2 class="error-title">Please fix these fields</h2><ul id="error-list"></ul></div>
-<form class="form-card" id="enquiry-form" novalidate aria-labelledby="form-title">
-<h2 id="form-title">Your enquiry</h2>
-<p>Fields marked <span class="req" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
-<div class="estimate-box" id="estimate-box" hidden></div>
-<fieldset><legend>About you</legend>
-<div class="field"><label for="fullname">Full name <span class="req" aria-hidden="true">*</span></label><input type="text" id="fullname" name="fullname" autocomplete="name" maxlength="60" required aria-describedby="fullname-hint fullname-err" aria-invalid="false"><span class="hint" id="fullname-hint">3 to 60 characters. Letters, spaces, full stops, hyphens and apostrophes.</span><p class="error" id="fullname-err" aria-live="polite"></p></div>
-<div class="row-2"><div class="field"><label for="email">Email <span class="req" aria-hidden="true">*</span></label><input type="email" id="email" name="email" autocomplete="email" maxlength="80" required aria-describedby="email-err" aria-invalid="false"><p class="error" id="email-err" aria-live="polite"></p></div>
-<div class="field"><label for="phone">Mobile number <span class="req" aria-hidden="true">*</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="16" placeholder="0300-1234567" required aria-describedby="phone-hint phone-err" aria-invalid="false"><span class="hint" id="phone-hint">Pakistani mobile: 03XX-XXXXXXX or +92 3XX XXXXXXX</span><p class="error" id="phone-err" aria-live="polite"></p></div></div>
-</fieldset>
-<fieldset><legend>What you need</legend>
-<div class="row-2"><div class="field"><label for="room">Preferred room type <span class="req" aria-hidden="true">*</span></label><select id="room" name="room" required aria-describedby="room-err" aria-invalid="false"><option value="">Choose a room type</option><option value="single">Single room (PKR 15,000)</option><option value="double">Double-sharing room (PKR 12,500 each)</option><option value="triple">Triple-sharing room (PKR 11,000 each)</option></select><p class="error" id="room-err" aria-live="polite"></p></div>
-<div class="field"><label for="movein">Preferred move-in date <span class="req" aria-hidden="true">*</span></label><input type="date" id="movein" name="movein" required aria-describedby="movein-hint movein-err" aria-invalid="false"><span class="hint" id="movein-hint">Today or within the next 12 months</span><p class="error" id="movein-err" aria-live="polite"></p></div></div>
-<div class="row-2"><div class="field"><label for="months">Length of stay in months <span class="hint">(optional)</span></label><input type="number" id="months" name="months" min="1" max="12" inputmode="numeric" aria-describedby="months-err" aria-invalid="false"><p class="error" id="months-err" aria-live="polite"></p></div></div>
-<div class="field"><label for="message">Your message <span class="req" aria-hidden="true">*</span></label><textarea id="message" name="message" maxlength="300" required aria-describedby="message-hint message-err message-count" aria-invalid="false" placeholder="For example: I study at Bahria University and would like to visit this week."></textarea><span class="hint" id="message-hint">10 to 300 characters</span><div class="counter" id="message-count" aria-live="off">0 / 300</div><p class="error" id="message-err" aria-live="polite"></p></div>
-</fieldset>
-<div class="field"><div class="checkbox"><input type="checkbox" id="consent" name="consent" required aria-describedby="consent-err" aria-invalid="false"><label for="consent">I agree that my details are put into an email draft on my own device. <span class="req" aria-hidden="true">*</span></label></div><p class="error" id="consent-err" aria-live="polite"></p></div>
-<div class="btn-row"><button class="btn btn-primary" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Send enquiry</button><button class="btn btn-outline" type="reset" id="form-reset">Clear form</button></div>
-</form>
-<div class="success" id="success" tabindex="-1" hidden><h2>Thank you, <span id="ok-name">friend</span>!</h2><p>Your enquiry is ready. Your reference number is <span class="ref" id="ok-ref">CR-0000</span>.</p><ul class="summary-list" id="ok-summary"></ul><p>Press <strong>Open email draft</strong> and send the message from your own email app. The hostel office replies within one working day (sample).</p><div class="btn-row"><a class="btn btn-primary" id="ok-mail" href="mailto:casahostel347@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Open email draft</a><button class="btn btn-outline" type="button" id="ok-copy"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy details</button><button class="btn btn-outline" type="button" id="ok-reset">New enquiry</button></div></div>
-</div>
-<aside class="grid stack">
-<div class="card side-card"><h3>What happens next</h3><ol class="check-list num-list"><li>You send the enquiry from your email app.</li><li>The office replies with availability.</li><li>You visit the hostel and see your room.</li><li>You pay the deposit to confirm your bed.</li></ol></div>
-<div class="card side-card"><h3>Prefer to talk?</h3><p><a href="tel:03000000000">0300-0000000</a><br>9 am – 8 pm, every day</p><p class="mb-0"><a class="link-arrow" href="contact.html">All contact details <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></p></div>
-<div class="card side-card"><h3>Your privacy</h3><p class="mb-0">This site does not store or send your details. Your answers stay in your browser until you choose to send the email yourself.</p></div>
-</aside>
-</div></section>
-</main>
-<footer class="site-footer">
-<div class="container">
-<div class="footer-grid">
-<div><div class="footer-brand"><img src="images/logo-mark.svg" width="44" height="44" alt="">Casa Royale Hostel</div><p>Student rooms in F-8, Islamabad: single, double and triple-sharing, each with its own washroom.</p></div>
-<div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="tour.html">360° Tour</a></li><li><a href="rules.html">Rules &amp; FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="enquiry.html">Enquire</a></li></ul></div>
-<div><h2>Visit</h2><ul><li>House 12, Street 5, F-8/3, Islamabad</li><li>Office: 9 am – 8 pm daily</li><li>Visitors: 4 pm – 8 pm</li></ul></div>
-<div><h2>Contact</h2><ul><li><a href="tel:03000000000">0300-0000000</a></li><li><a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></li><li><a href="enquiry.html">Send an enquiry</a></li></ul></div>
-</div>
-<div class="footer-bottom"><span>© 2026 Team Nexus. Student project for CSC-114, Bahria University Islamabad. Not an official university website.</span><span>Address, prices and rules are sample details.</span></div>
-</div>
-</footer>
-<button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></button>
-<script src="js/main.js" defer></script>
-<script src="js/form.js" defer></script>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
+        <span class="brand-text">
+          <strong>Casa Royale Hostel</strong>
+          <small>F-8/3, Islamabad</small>
+        </span>
+      </a>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="facilities.html">Facilities &amp; Gallery</a></li>
+          <li><a href="rules.html">Rules &amp; FAQs</a></li>
+          <li><a href="enquiry.html" aria-current="page">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-reveal>
+      <span class="eyebrow">Direct Student &amp; Parent Desk</span>
+      <h1>Enquire About a Room</h1>
+      <p>Complete the form below to check room availability and generate an instant enquiry reference ticket.</p>
+
+      <div class="enquiry-layout">
+        <form id="enquiry-form" action="#" method="post" novalidate>
+          <fieldset>
+            <legend>Applicant &amp; Room Preference Details</legend>
+            <p class="form-row">
+              <label for="name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" placeholder="e.g. Hassam Bin Idrees" required minlength="3" maxlength="60">
+              <span class="field-error" id="err-name" aria-live="polite"></span>
+            </p>
+            <p class="form-row">
+              <label for="email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="e.g. student@example.com" required>
+              <span class="field-error" id="err-email" aria-live="polite"></span>
+            </p>
+            <p class="form-row">
+              <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 0300-1234567" required>
+              <span class="field-error" id="err-phone" aria-live="polite"></span>
+            </p>
+            <p class="form-row">
+              <label for="room">Preferred Room Type</label>
+              <select id="room" name="room">
+                <option value="Single room">Single room (From PKR 15,000/mo)</option>
+                <option value="Double-sharing room">Double-sharing room (From PKR 25,000/mo)</option>
+                <option value="Triple-sharing room">Triple-sharing room (From PKR 40,000/mo)</option>
+              </select>
+            </p>
+            <p class="form-row">
+              <label for="msg">Message or Questions <span aria-hidden="true">*</span></label>
+              <textarea id="msg" name="msg" rows="4" placeholder="Mention your university, expected move-in month, or questions..." required minlength="15" maxlength="500"></textarea>
+              <span class="field-error" id="err-msg" aria-live="polite"></span>
+            </p>
+            <button class="btn btn-primary" type="submit">Send Enquiry</button>
+          </fieldset>
+        </form>
+
+        <aside class="ticket-panel" id="ticket-panel" aria-live="polite">
+          <h2>Enquiry Status</h2>
+          <p id="ticket-placeholder">Submit the form to receive an instant reference ticket ID for follow-up with hostel management.</p>
+          <div id="ticket-receipt" class="ticket-receipt" hidden>
+            <span class="ticket-badge">ENQUIRY LOGGED (DEMO)</span>
+            <h3 id="ticket-id">CRH-2026-0000</h3>
+            <p><strong>Applicant:</strong> <span id="t-name"></span></p>
+            <p><strong>Room Tier:</strong> <span id="t-room"></span></p>
+            <p><strong>Contact:</strong> <span id="t-contact"></span></p>
+            <button type="button" class="btn btn-outline btn-sm" id="copy-ticket-btn">Copy Reference ID</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
+      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
+    </div>
+  </footer>
 </body>
 </html>

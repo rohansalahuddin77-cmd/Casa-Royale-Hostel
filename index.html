@@ -1,132 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Casa Royale Hostel | Student rooms in F-8, Islamabad</title>
-<meta name="description" content="Student hostel in F-8, Islamabad with single, double and triple-sharing rooms. Compare prices and take a 360-degree virtual tour.">
-<meta name="theme-color" content="#0a3340">
-<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css">
-<script>try{var t=localStorage.getItem("cr-theme");if(t){document.documentElement.setAttribute("data-theme",t)}}catch(e){}</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Casa Royale Hostel: single, double and triple-sharing rooms for students in Islamabad.">
+  <title>Home | Casa Royale Hostel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<header class="site-header">
-<div class="container header-inner">
-<a class="brand" href="index.html"><img src="images/logo-mark.svg" width="42" height="42" alt=""><span>Casa Royale<small>Student hostel · F-8</small></span></a>
-<nav class="nav" id="site-nav" aria-label="Main navigation"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="tour.html">360° Tour</a></li><li><a href="rules.html">Rules &amp; FAQs</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
-<div class="header-actions">
-<button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="ico-moon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="ico-sun"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></span></button>
-<a class="btn btn-primary btn-sm" href="enquiry.html">Enquire</a>
-<button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
-</div>
-</div>
-</header>
-<main id="main">
-<section class="hero" aria-labelledby="hero-title">
-<img class="hero-img" src="images/exterior.jpg" width="2000" height="1000" alt="Front of Casa Royale Hostel: a three-storey building with a teal stair tower, balconies and a front gate">
-<div class="container"><div class="hero-inner">
-<span class="eyebrow on-dark">Student hostel · F-8, Islamabad</span>
-<h1 id="hero-title">Rooms for students, <em>seen before you visit.</em></h1>
-<p>Single, double and triple-sharing rooms with an attached washroom in every room, plus a shared kitchen, dining area, laundry and lounge. Walk through each space in 360° from home.</p>
-<div class="hero-cta"><a class="btn btn-primary" href="tour.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> Take the 360° tour</a><a class="btn btn-ghost" href="rooms.html">Compare rooms and prices</a></div>
-<p class="hero-note">Sample details: the address, prices and availability on this site are for a student project.</p>
-</div></div>
-</section>
-<section class="finder" aria-labelledby="finder-title">
-<div class="container"><form class="finder-card" action="rooms.html" method="get">
-<h2 id="finder-title" class="sr-only">Find a room</h2>
-<div><label for="f-type">Room type</label><select id="f-type" name="type"><option value="all">Any room type</option><option value="single">Single room</option><option value="double">Double-sharing room</option><option value="triple">Triple-sharing room</option></select></div>
-<div><label for="f-budget">Monthly budget per resident</label><div class="budget-row"><input type="range" id="f-budget" name="budget" min="10000" max="20000" step="500" value="15000"><output id="f-budget-out" for="f-budget">PKR 15,000</output></div></div>
-<button class="btn btn-primary" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg> Find rooms</button>
-</form>
-<div class="stats">
-<div class="stat"><strong data-count="3">3</strong><span>room types</span></div><div class="stat"><strong data-count="8">8</strong><span>spaces to explore in 360°</span></div><div class="stat"><strong data-count="11">11</strong><span>facilities included</span></div><div class="stat"><strong>24/7</strong><span>gate security</span></div>
-</div></div>
-</section>
-<section class="section" aria-labelledby="why-title"><div class="container">
-<div class="section-head"><span class="eyebrow">Why Casa Royale</span><h2 id="why-title">Everything a student needs, in one place</h2><p class="lead">Quiet rooms to study in, shared spaces to relax in, and the details parents ask about first.</p></div>
-<div class="grid cols-3"><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div><h3>Attached washroom</h3><p>Every room has its own washroom with a shower and a hot-water geyser.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div><h3>Wi-Fi</h3><p>Fibre internet in every room and shared space (sample detail).</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Security</h3><p>Gate guard, CCTV in shared areas and a visitor register.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>Backup power</h3><p>An inverter keeps lights, fans and Wi-Fi on during load-shedding.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div><h3>Shared kitchen</h3><p>Fridge, four-burner hob, microwave and kettle. Open 6 am to 11 pm.</p></div><div class="card feature reveal"><div class="ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg></div><h3>Laundry</h3><p>Two washing machines, a dryer, ironing board and a drying rack.</p></div></div>
-<p class="mt-2"><a class="link-arrow" href="facilities.html">See all facilities and photos <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></p>
-</div></section>
-<section class="section tint" aria-labelledby="rooms-title"><div class="container">
-<div class="section-head"><span class="eyebrow">Rooms</span><h2 id="rooms-title">Choose the room that suits you</h2><p class="lead">Prices are per resident per month. Every room includes an attached washroom.</p></div>
-<div class="grid cols-3"><article class="card room-card" data-type="single" data-price="15000" data-beds="2">
-<div class="media"><img src="images/room-single-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Single room with bed, desk, wardrobe and window"><span class="badge">Most private</span></div>
-<div class="card-body">
-<h3>Single room</h3>
-<ul class="room-meta"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 1 resident</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> 3.4 × 4.2 m (≈ 14 m²)</li></ul>
-<p>Your own room with a desk by the window. Best for quiet study and light sleepers.</p>
-<ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Private room</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Attached washroom</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Split AC and ceiling fan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Study desk and chair</li></ul>
-<p class="price">PKR 15,000 <small>per resident / month</small></p>
-<p class="mb-0"><span class="badge ok">2 beds left (sample)</span></p>
-<div class="room-actions"><a class="btn btn-primary btn-sm" href="tour.html#single"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> 360° view</a><a class="btn btn-outline btn-sm" href="enquiry.html?room=single">Enquire</a></div>
-</div>
-</article>
-<article class="card room-card" data-type="double" data-price="12500" data-beds="3">
-<div class="media"><img src="images/room-double-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Double-sharing room with bed, desk, wardrobe and window"><span class="badge">Most popular</span></div>
-<div class="card-body">
-<h3>Double-sharing room</h3>
-<ul class="room-meta"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 2 residents</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> 4.0 × 4.6 m (≈ 18 m²)</li></ul>
-<p>Share with one roommate. Two beds, a shared study table and plenty of space in between.</p>
-<ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Two beds with bedside tables</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Attached washroom</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Split AC and ceiling fan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Shared study table, two chairs</li></ul>
-<p class="price">PKR 12,500 <small>per resident / month</small></p>
-<p class="mb-0"><span class="badge ok">3 beds left (sample)</span></p>
-<div class="room-actions"><a class="btn btn-primary btn-sm" href="tour.html#double"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> 360° view</a><a class="btn btn-outline btn-sm" href="enquiry.html?room=double">Enquire</a></div>
-</div>
-</article>
-<article class="card room-card" data-type="triple" data-price="11000" data-beds="1">
-<div class="media"><img src="images/room-triple-sm.jpg" width="640" height="400" loading="lazy" decoding="async" alt="Triple-sharing room with bed, desk, wardrobe and window"><span class="badge">Best value</span></div>
-<div class="card-body">
-<h3>Triple-sharing room</h3>
-<ul class="room-meta"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> 3 residents</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> 4.8 × 5.2 m (≈ 25 m²)</li></ul>
-<p>The lowest price per resident. A big, bright room for three friends or classmates.</p>
-<ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Three beds</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Attached washroom</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Split AC and ceiling fan</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Study table for two plus extra desk</li></ul>
-<p class="price">PKR 11,000 <small>per resident / month</small></p>
-<p class="mb-0"><span class="badge ok">1 bed left (sample)</span></p>
-<div class="room-actions"><a class="btn btn-primary btn-sm" href="tour.html#triple"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> 360° view</a><a class="btn btn-outline btn-sm" href="enquiry.html?room=triple">Enquire</a></div>
-</div>
-</article>
-</div>
-<p class="mt-2"><a class="link-arrow" href="rooms.html">Compare all rooms side by side <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></p>
-</div></section>
-<section class="section dark" aria-labelledby="tour-title"><div class="container">
-<div class="section-head"><span class="eyebrow">Virtual tour</span><h2 id="tour-title">Step inside. Drag to look around.</h2><p class="lead">These 360° views are 3D renders of the hostel spaces. Pick a room below, then drag, scroll to zoom, or use the arrow keys.</p></div>
-<div class="pano" id="home-pano" data-spot="double" role="application" aria-label="360 degree viewer. Drag or use the arrow keys to look around.">
-<div class="pano-fallback"><img src="panos/double.jpg" width="2048" height="1024" alt="Equirectangular panorama of the double-sharing room. Scroll sideways to look around."></div>
-</div>
-<div class="chips mt-2" data-pano-for="home-pano" role="group" aria-label="Choose a space to view"><button class="chip" type="button" data-spot="single" aria-pressed="false">Single room</button><button class="chip" type="button" data-spot="double" aria-pressed="true">Double-sharing room</button><button class="chip" type="button" data-spot="triple" aria-pressed="false">Triple-sharing room</button><button class="chip" type="button" data-spot="washroom" aria-pressed="false">Attached washroom</button><button class="chip" type="button" data-spot="kitchen" aria-pressed="false">Shared kitchen</button><button class="chip" type="button" data-spot="dining" aria-pressed="false">Dining area</button><button class="chip" type="button" data-spot="laundry" aria-pressed="false">Laundry</button><button class="chip" type="button" data-spot="lounge" aria-pressed="false">Visiting &amp; study lounge</button></div>
-<p class="mt-2"><a class="btn btn-primary" href="tour.html">Open the full tour with floor plan</a></p>
-</div></section>
-<section class="section" aria-labelledby="loc-title"><div class="container split">
-<div><span class="eyebrow">Location</span><h2 id="loc-title">In the heart of F-8, Islamabad</h2><p class="lead">Close to F-8 Markaz for shops, cafés and banks, and a short drive from Bahria University’s Islamabad campus.</p><ul class="check-list"><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> House 12, Street 5, F-8/3, Islamabad (sample address)</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Office open 9 am – 8 pm every day</li><li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <a href="tel:03000000000">0300-0000000</a></li></ul><a class="btn btn-outline" href="contact.html">Directions and contact <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
-<div><iframe class="map-frame" title="Map showing F-8 Markaz, Islamabad, the area of Casa Royale Hostel" src="https://www.google.com/maps?q=F-8+Markaz,+Islamabad,+Pakistan&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><p class="map-note">Google Maps shows F-8 Markaz because the hostel address is sample data.</p></div>
-</div></section>
-<section class="section tint" aria-labelledby="how-title"><div class="container">
-<div class="section-head center"><span class="eyebrow">How it works</span><h2 id="how-title">From first look to your own key in four steps</h2></div>
-<ol class="steps"><li><h3>Compare</h3><p>Use the table, filters and cost estimator on the Rooms page.</p></li><li><h3>Look around</h3><p>Walk through every room in 360° from your phone or laptop.</p></li><li><h3>Send an enquiry</h3><p>Tell us your room type and move-in date. We reply by email or phone.</p></li><li><h3>Visit and confirm</h3><p>See the hostel in person, then pay the deposit to confirm your bed.</p></li></ol>
-</div></section>
-<section class="section" aria-labelledby="faq-title"><div class="container narrow">
-<div class="section-head"><span class="eyebrow">Quick answers</span><h2 id="faq-title">Questions parents ask first</h2></div>
-<details class="faq"><summary>Can I compare the rooms online?</summary><div class="answer"><p>Yes. The <a href="rooms.html">Rooms page</a> has a comparison table and a cost estimator, and the <a href="tour.html">360° tour</a> lets you look around every room before you visit.</p></div></details><details class="faq"><summary>How do I apply?</summary><div class="answer"><p>Send an enquiry on the <a href="enquiry.html">Enquire page</a>. The hostel office replies by email or phone, you visit the hostel, and your bed is confirmed when you pay the deposit.</p></div></details><details class="faq"><summary>Is there online payment?</summary><div class="answer"><p>No. This website does not take payments. Rent and the deposit are paid at the hostel office or by bank transfer after your bed is confirmed.</p></div></details><p class="mt-2"><a class="link-arrow" href="rules.html">Read all rules and FAQs <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></p>
-</div></section>
-<section class="section pt-0"><div class="container"><div class="cta-band"><div><h2>Ready to see it in person?</h2><p>Send an enquiry. The hostel office replies by email or phone.</p></div><a class="btn btn-primary" href="enquiry.html">Enquire about a room</a></div></div></section>
-</main>
-<footer class="site-footer">
-<div class="container">
-<div class="footer-grid">
-<div><div class="footer-brand"><img src="images/logo-mark.svg" width="44" height="44" alt="">Casa Royale Hostel</div><p>Student rooms in F-8, Islamabad: single, double and triple-sharing, each with its own washroom.</p></div>
-<div><h2>Explore</h2><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="tour.html">360° Tour</a></li><li><a href="rules.html">Rules &amp; FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="enquiry.html">Enquire</a></li></ul></div>
-<div><h2>Visit</h2><ul><li>House 12, Street 5, F-8/3, Islamabad</li><li>Office: 9 am – 8 pm daily</li><li>Visitors: 4 pm – 8 pm</li></ul></div>
-<div><h2>Contact</h2><ul><li><a href="tel:03000000000">0300-0000000</a></li><li><a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></li><li><a href="enquiry.html">Send an enquiry</a></li></ul></div>
-</div>
-<div class="footer-bottom"><span>© 2026 Team Nexus. Student project for CSC-114, Bahria University Islamabad. Not an official university website.</span><span>Address, prices and rules are sample details.</span></div>
-</div>
-</footer>
-<button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></button>
-<script src="js/main.js" defer></script>
-<script src="js/tour-data.js" defer></script>
-<script src="js/tour.js" defer></script>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
+        <span class="brand-text">
+          <strong>Casa Royale Hostel</strong>
+          <small>F-8/3, Islamabad</small>
+        </span>
+      </a>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="facilities.html">Facilities &amp; Gallery</a></li>
+          <li><a href="rules.html">Rules &amp; FAQs</a></li>
+          <li><a href="enquiry.html">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="editorial-hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-copy animate-fade-up">
+        <span class="eyebrow">Student Living in Sector F-8/3, Islamabad</span>
+        <h1 id="hero-heading">From Arrival To Belonging</h1>
+        <p class="hero-lead">A calm, well-managed student residence near Islamabad&rsquo;s leading universities. Casa Royale Hostel offers single, double-sharing, and triple-sharing rooms&mdash;each with an attached washroom, high-speed study spaces, and vibrant community life.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#room-explorer">Explore 3D Room Tours</a>
+          <a class="btn btn-outline" href="rooms.html#fee-calculator">Calculate Monthly Fee</a>
+        </div>
+        <ul class="hero-badges" aria-label="Key hostel highlights">
+          <li><strong>3</strong> Room Tiers</li>
+          <li><strong>100%</strong> Attached Washrooms</li>
+          <li><strong>24/7</strong> Security &amp; Backup Power</li>
+        </ul>
+      </div>
+
+      <div class="hero-collage animate-fade-up delay-1" aria-label="Student community and hostel room collage">
+        <figure class="collage-main-card">
+          <img src="collage-banner.jpg" alt="Editorial student community collage banner reading From Arrival To Belonging" width="800" height="254">
+          <figcaption>Community life and shared moments at Casa Royale Hostel</figcaption>
+        </figure>
+        <div class="collage-subgrid">
+          <figure class="collage-tile float-slow">
+            <img src="room-standard.jpg" alt="Standard private room with warm bedding and wooden study desk" width="400" height="267">
+            <figcaption>Standard Private Room</figcaption>
+          </figure>
+          <figure class="collage-tile float-delayed">
+            <img src="room-studio.jpg" alt="Bright modern single studio with large window and ergonomic study chair" width="400" height="400">
+            <figcaption>Modern Single Studio</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="room-showcase" id="room-explorer" aria-labelledby="explorer-heading" data-reveal>
+      <div class="section-head-center">
+        <span class="eyebrow">Interactive Space Preview</span>
+        <h2 id="explorer-heading">YOUR HOME BASE: EXPLORE OUR ROOMS</h2>
+        <p class="section-sub">Interactive 3D Walkthroughs &amp; Animated Room Tours &mdash; Hover, switch view modes, or click hotspots to inspect our spaces.</p>
+        <div class="tour-mode-bar" role="group" aria-label="Room preview display modes">
+          <button type="button" class="mode-btn is-active" data-tour-mode="animated" aria-pressed="true">Animated Tours</button>
+          <button type="button" class="mode-btn" data-tour-mode="360" aria-pressed="false">360&deg; Views</button>
+          <button type="button" class="mode-btn" data-tour-mode="details" aria-pressed="false">Room Details</button>
+        </div>
+      </div>
+
+      <div class="tour-grid" id="tour-cards-container">
+        <article class="tour-card" data-room-id="standard">
+          <div class="tour-media">
+            <img src="room-standard.jpg" alt="Standard Private Room with single bed, study desk, and window blind" width="547" height="365">
+            <span class="tour-pill tour-pill-left">+ ANIMATED 3D TOUR</span>
+            <span class="tour-pill tour-pill-right">360&deg; INTERACTIVE</span>
+
+            <button type="button" class="hotspot hs-bed" data-spot-title="Cozy Single Bed" data-spot-desc="Orthopedic mattress, wooden headboard, and fresh linen set.">
+              <span class="hs-dot"></span><span class="hs-label">Cozy Single Bed</span>
+            </button>
+            <button type="button" class="hotspot hs-desk" data-spot-title="Dedicated Study Desk" data-spot-desc="Full-width timber desk with drawer storage, task chair, and power sockets.">
+              <span class="hs-dot"></span><span class="hs-label">Dedicated Study Desk</span>
+            </button>
+
+            <div class="tour-overlay-bar">
+              <div>
+                <h3>STANDARD PRIVATE ROOM</h3>
+                <p>Comfortable &bull; Quiet &bull; Fully Furnished &bull; PKR 15,000/mo</p>
+              </div>
+              <button type="button" class="btn btn-sm open-3d-btn" data-room="standard">Launch Tour</button>
+            </div>
+          </div>
+          <div class="tour-detail-drawer">
+            <p><strong>Dimensions:</strong> 12 ft &times; 10 ft &bull; <strong>Washroom:</strong> Private Attached &bull; <strong>Occupancy:</strong> 1 Student</p>
+          </div>
+        </article>
+
+        <article class="tour-card" data-room-id="studio">
+          <div class="tour-media">
+            <img src="room-studio.jpg" alt="Modern Single Studio with floor-to-ceiling daylight window, ergonomic chair, and shelving" width="447" height="447">
+            <span class="tour-pill tour-pill-left">+ DAYLIGHT STUDIO</span>
+            <span class="tour-pill tour-pill-right">360&deg; INTERACTIVE</span>
+
+            <button type="button" class="hotspot hs-window" data-spot-title="Natural Daylight" data-spot-desc="Floor-to-ceiling insulated window overlooking green courtyard trees.">
+              <span class="hs-dot"></span><span class="hs-label">Natural Daylight</span>
+            </button>
+            <button type="button" class="hotspot hs-chair" data-spot-title="Ergonomic Workspace" data-spot-desc="Mesh swivel study chair, wide white workstation, and overhead book shelving.">
+              <span class="hs-dot"></span><span class="hs-label">Ergonomic Workspace</span>
+            </button>
+
+            <div class="tour-overlay-bar">
+              <div>
+                <h3>MODERN SINGLE STUDIO</h3>
+                <p>Bright &bull; Natural Light &bull; Dedicated Desk &bull; PKR 18,000/mo</p>
+              </div>
+              <button type="button" class="btn btn-sm open-3d-btn" data-room="studio">Launch Tour</button>
+            </div>
+          </div>
+          <div class="tour-detail-drawer">
+            <p><strong>Dimensions:</strong> 14 ft &times; 11 ft &bull; <strong>Washroom:</strong> Private Attached &bull; <strong>Occupancy:</strong> 1 Student</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="hotspot-readout" id="hotspot-readout" aria-live="polite">
+        <strong>Tip:</strong> Click any pulsing pin on a room photo to inspect furniture &amp; layout details, or click <em>Launch Tour</em> for a 3D pan-and-zoom walkthrough.
+      </div>
+
+      <div class="center-cta">
+        <a class="btn btn-primary" href="rooms.html">Compare All Room Tiers &rarr;</a>
+        <a class="btn btn-outline" href="enquiry.html">Book Your Room</a>
+      </div>
+    </section>
+
+    <section id="preview" data-reveal>
+      <h2>All Accommodation Options</h2>
+      <p>Every room tier includes an attached tiled washroom, high-speed Wi-Fi access, and full access to shared hostel spaces.</p>
+      <div class="cards">
+        <article class="card">
+          <img src="room-single.svg" alt="Illustration of a single room with one bed" width="300" height="160">
+          <h3>Single Room</h3>
+          <p>One resident, private attached washroom, study desk, and wardrobe. <strong>From PKR 15,000/mo</strong>.</p>
+        </article>
+        <article class="card">
+          <img src="room-double.svg" alt="Illustration of a double-sharing room with two beds" width="300" height="160">
+          <h3>Double-Sharing Room</h3>
+          <p>Two residents, individual beds and study desks, private attached washroom. <strong>From PKR 25,000/mo</strong>.</p>
+        </article>
+        <article class="card">
+          <img src="room-triple.svg" alt="Illustration of a triple-sharing room with three beds" width="300" height="160">
+          <h3>Triple-Sharing Room</h3>
+          <p>Three residents, spacious layout with attached washroom and storage lockers. <strong>From PKR 40,000/mo</strong>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="highlights" data-reveal>
+      <h2>Shared Facilities &amp; Daily Comfort</h2>
+      <ul class="feature-list">
+        <li><strong>Shared Kitchen:</strong> Clean induction &amp; gas cooking counters, microwave, and filtered drinking water.</li>
+        <li><strong>Dining Area:</strong> Ventilated communal dining hall with hygienic meal service options.</li>
+        <li><strong>Automated Laundry:</strong> Dedicated washing and drying zone with scheduled weekly slots.</li>
+        <li><strong>Quiet Study Environment:</strong> Uninterrupted power backup and fiber internet across all floors.</li>
+      </ul>
+    </section>
+
+    <div class="modal-backdrop" id="tour-modal" role="dialog" aria-modal="true" aria-labelledby="modal-room-title" hidden>
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3 id="modal-room-title">3D Room Walkthrough</h3>
+          <button type="button" class="modal-close" id="close-tour-modal" aria-label="Close 3D room tour">&times;</button>
+        </div>
+        <div class="tour-stage" id="tour-stage">
+          <img id="modal-room-img" src="room-standard.jpg" alt="3D interactive view of selected hostel room">
+        </div>
+        <div class="tour-controls">
+          <button type="button" class="btn btn-sm" id="pan-left">Pan Left</button>
+          <button type="button" class="btn btn-sm" id="pan-right">Pan Right</button>
+          <button type="button" class="btn btn-sm" id="zoom-toggle">Toggle Zoom</button>
+          <button type="button" class="btn btn-outline btn-sm" id="reset-view">Reset</button>
+        </div>
+        <p id="modal-room-desc" class="modal-desc"></p>
+        <div class="modal-footer">
+          <a href="enquiry.html" class="btn btn-primary">Enquire About This Room</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
+      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
+    </div>
+  </footer>
 </body>
 </html>

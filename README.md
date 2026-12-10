@@ -1,26 +1,35 @@
-# Casa Royale Hostel - Hostel Information and Enquiry Website
+# Casa Royale Hostel Website (Deliverable 3 Final)
 
-Course project for **CSC-114 Introduction to ICT**, Bahria University Islamabad (Fall 2026), Phase 3 (final).
-Team: **Team Nexus** - Rohan Salahuddin (01-134262-131), Hassam Bin Idrees (01-134262-031). Instructor: Ms. Nadia Kalsoom.
+**Group Name:** Team Nexus  
+**Course:** CSC-114 Introduction to Information and Communication Technology (Fall 2026)  
+**Institution:** Bahria University, Islamabad Campus  
+**Instructor:** Ms. Nadia Kalsoom  
 
-> Casa Royale Hostel is a case study. The address, prices, availability and rules are **sample details**, and this is not an official Bahria University website.
+## Team Members
+- **Rohan Salahuddin** (`01-134262-131`) — UI Layout, Wireframes, Responsive CSS3, Testing & Validation
+- **Hassam Bin Idrees** (`01-134262-031`) — Requirements Analysis, Semantic HTML5, JavaScript Interactivity, GitHub & Documentation
 
-## What it is
-A static, 8-page website for a student hostel in F-8, Islamabad: rooms and prices, facilities and gallery, a **360-degree virtual tour** of every space, a cost estimator, rules and FAQs, a validated enquiry form, and contact details with a Google Map.
+## Project Overview
+Casa Royale Hostel is a seven-page responsive student residence website designed for a sample student hostel in Sector F-8/3, Islamabad. It centralizes room tiers, attached washroom floor plans, shared facilities, rules, fee estimation, and validated online enquiries.
 
-## How to run
-* **Easiest:** double-click `index.html` (works from a folder or USB drive, including the 360 tour).
-* **Local server (optional):** `python -m http.server 8000` in this folder, then open http://localhost:8000
-* **Online:** GitHub Pages - upload the *contents* of this folder to the repository root (so `index.html` is in the top folder), then Settings > Pages > Deploy from branch `main` / root.
+## Pages Included
+1. `index.html` — Editorial animated collage hero (*From Arrival To Belonging*), interactive 3D & animated room tour showcase (*Your Home Base: Explore Our Rooms*), room overview cards, and shared facility highlights.
+2. `about.html` — Hostel overview, interactive zone-filterable architectural floor plan (`room-layout.jpg`), and target audience summary.
+3. `rooms.html` — Side-by-side room comparison table (Single, Double-Sharing, Triple-Sharing) and interactive JavaScript Fee & Semester Estimator.
+4. `facilities.html` — Core facilities breakdown and filterable visual gallery with keyboard-accessible lightbox preview.
+5. `rules.html` — Numbered hostel rules and live keyword-searchable FAQ accordion.
+6. `enquiry.html` — Client-side validated enquiry form with instant reference ticket (`CRH-2026-XXXX`) generator.
+7. `contact.html` — Contact details, visiting hours, and interactive Islamabad university campus commute estimator.
 
-## Pages
-`index.html` Home - `about.html` About + floor plan - `rooms.html` Rooms, filters, comparison table, cost estimator - `facilities.html` Facilities + gallery - `tour.html` 360 tour - `rules.html` Rules and FAQs - `enquiry.html` Enquiry form - `contact.html` Contact + map
+## Assets & Structure
+- `style.css` — External responsive stylesheet with CSS custom properties, Flexbox/Grid layouts, keyframe animations, and dark/light comfort theme.
+- `script.js` — Modular vanilla ES6+ JavaScript powering all interactive features without external dependencies.
+- `room-standard.jpg`, `room-studio.jpg`, `collage-banner.jpg` — Real room & editorial collage photography.
+- `logo.svg`, `hero.svg`, `room-single.svg`, `room-double.svg`, `room-triple.svg`, `room-layout.jpg` — Custom vector graphics and floor plan.
 
-## Interactive features (JavaScript, `js/`)
-Form validation (`form.js`), cost estimator (`calculator.js`), room filter and sort (`rooms.js`), 360 viewer in plain WebGL (`tour.js`, `tour-data.js`), interactive floor plan (`floorplan.js`), gallery filter and lightbox (`gallery.js`), FAQ search (`faq.js`), dark mode, mobile menu, copy buttons and counters (`main.js`).
+## How to Run Locally or Deploy on GitHub Pages
+1. Clone or download this repository and open `index.html` in any modern browser (Chrome, Edge, Firefox, Safari).
+2. To host live on GitHub Pages: push all files inside `Website/` to the root of the `main` branch of `https://github.com/rohansalahuddin77-cmd/Casa-Royale-Hostel`, go to **Settings > Pages**, select `Deploy from a branch` (`main` / `/ (root)`), and save.
 
-## Folder structure
-`css/style.css` one style sheet - `js/` scripts - `fonts/` Lora and DM Sans (SIL OFL) - `images/` renders, logo - `panos/` 8 panoramas (2048x1024), `panos/data/` base64 copies used only when opened from disk.
-
-## Credits
-Images are 3D renders created by the team with their own path-tracing program (not photographs). Fonts: Lora, DM Sans (SIL Open Font Licence). Icons: Feather (MIT). Code and text prepared with the help of an AI assistant (Claude, Anthropic) and adapted by the team, as stated in the report.
+## Disclaimer
+Address, phone number (`0300-0000000`), monthly prices, and rules are sample details created for this CSC-114 academic project and are not an official Bahria University website.
