@@ -158,11 +158,28 @@ document.addEventListener("DOMContentLoaded", () => {
     triple: "<strong>Triple-Sharing Room Wing:</strong> Spacious three-resident room connected to an attached washroom and close to the laundry zone.",
     shared: "<strong>Communal Spaces:</strong> Dedicated Kitchen, Hygienic Dining Area, and Automated Laundry room separated from quiet sleeping quarters."
   };
+  const floorplanImg = document.getElementById("floorplan-img");
+  const zoneImages = {
+    all: "room-layout.jpg",
+    single: "layout-single.jpg",
+    double: "layout-double.jpg",
+    triple: "layout-triple.jpg",
+    shared: "layout-shared.jpg"
+  };
+  if (floorplanImg) {
+    // If a zone image is missing, fall back to the full layout picture
+    floorplanImg.addEventListener("error", () => {
+      if (!floorplanImg.src.endsWith("room-layout.jpg")) floorplanImg.src = "room-layout.jpg";
+    });
+  }
   document.querySelectorAll("[data-zone]").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll("[data-zone]").forEach((b) => b.classList.remove("is-active"));
       btn.classList.add("is-active");
       const key = btn.getAttribute("data-zone");
+      if (floorplanImg && zoneImages[key]) {
+        floorplanImg.src = zoneImages[key];
+      }
       if (zoneInfo && zoneDescriptions[key]) {
         zoneInfo.innerHTML = zoneDescriptions[key];
       }
