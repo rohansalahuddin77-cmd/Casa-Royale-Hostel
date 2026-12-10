@@ -4,29 +4,28 @@
    ========================================================================== */
 
 :root {
-  --teal: #2C4329;          /* forest green: header, footer, headings, buttons */
-  --teal-dark: #1B281E;     /* deepest green */
-  --amber: #7E6631;         /* bronze: buttons and highlights */
-  --amber-hover: #8C7035;
-  --accent-text: #D9B873;   /* light bronze for text on dark green */
-  --taupe: #99846F;
-  --bg: #EDECE6;            /* warm off-white page */
-  --surface: #FAF9F5;
-  --ink: #1B281E;
-  --muted: #58634F;
-  --line: #D6D2C5;
-  --shadow: 0 12px 28px rgba(27, 40, 30, 0.10);
+  --teal: #3B2418;          /* brown: header, footer, headings */
+  --teal-dark: #2A1911;
+  --amber: #8EC5FF;         /* baby blue: buttons and highlights */
+  --amber-hover: #B3D8FF;
+  --accent-text: #8EC5FF;   /* baby blue text on dark brown */
+  --bg: #F2E8DA;            /* cream page */
+  --surface: #FAF5EC;
+  --ink: #3B2418;
+  --muted: #6E584A;
+  --line: #DCCDB6;
+  --shadow: 0 12px 28px rgba(59, 36, 24, 0.12);
   --radius: 12px;
 }
 
 body.comfort-dark {
-  --teal: #2C4329;
-  --teal-dark: #14201A;
-  --bg: #1B281E;            /* deep forest page */
-  --surface: #243526;
-  --ink: #EDECE6;
-  --muted: #BAC2B1;
-  --line: #3C5039;
+  --teal: #4A2F20;
+  --teal-dark: #1F130C;
+  --bg: #24160F;            /* deep brown page */
+  --surface: #3B2418;
+  --ink: #F2E8DA;
+  --muted: #CDBBA6;
+  --line: #5A3E2E;
   --shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
 }
 
@@ -57,7 +56,7 @@ h1, h2, h3 {
 body.comfort-dark h1,
 body.comfort-dark h2,
 body.comfort-dark h3 {
-  color: #EDECE6;
+  color: #F2E8DA;
 }
 
 h1 { font-size: 2.2rem; }
@@ -78,7 +77,7 @@ img {
   left: -9999px;
   top: 0;
   background: var(--amber);
-  color: #FFFFFF;
+  color: #3B2418;
   padding: 0.6rem 1rem;
   font-weight: bold;
   z-index: 1000;
@@ -130,7 +129,7 @@ img {
 
 .brand-text small {
   font-size: 0.78rem;
-  color: #E3E9DC;
+  color: #E9DCC8;
 }
 
 .header-controls {
@@ -155,7 +154,7 @@ img {
 .icon-btn:hover,
 .menu-toggle:hover {
   background: var(--amber);
-  color: #FFFFFF;
+  color: #3B2418;
 }
 
 .menu-toggle {
@@ -186,7 +185,7 @@ nav a {
 nav a:hover,
 nav a[aria-current="page"] {
   background: var(--amber);
-  color: #FFFFFF;
+  color: #3B2418;
 }
 
 a:focus-visible,
@@ -194,7 +193,7 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid var(--amber);
+  outline: 3px solid var(--teal);
   outline-offset: 2px;
 }
 
@@ -216,7 +215,7 @@ section {
   font-weight: bold;
   letter-spacing: 0.1em;
   color: var(--teal);
-  background: rgba(126, 102, 49, 0.16);
+  background: rgba(142, 197, 255, 0.32);
   padding: 0.25rem 0.65rem;
   border-radius: 999px;
   margin-bottom: 0.6rem;
@@ -230,7 +229,7 @@ body.comfort-dark .eyebrow {
 .btn {
   display: inline-block;
   background: var(--amber);
-  color: #FFFFFF;
+  color: #3B2418;
   font-weight: bold;
   border: 2px solid var(--amber);
   border-radius: 8px;
@@ -244,7 +243,7 @@ body.comfort-dark .eyebrow {
 .btn:hover {
   background: var(--amber-hover);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(126, 102, 49, 0.35);
+  box-shadow: 0 6px 16px rgba(142, 197, 255, 0.45);
 }
 
 .btn-outline {
@@ -336,7 +335,7 @@ body.comfort-dark .hero-badges strong {
 .collage-main-card:hover,
 .collage-tile:hover {
   transform: translateY(-4px) scale(1.01);
-  box-shadow: 0 14px 28px rgba(27, 40, 30, 0.16);
+  box-shadow: 0 14px 28px rgba(59, 36, 24, 0.16);
 }
 
 .collage-main-card figcaption,
@@ -431,7 +430,7 @@ body.comfort-dark .hero-badges strong {
 
 .tour-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 16px 32px rgba(27, 40, 30, 0.16);
+  box-shadow: 0 16px 32px rgba(59, 36, 24, 0.16);
 }
 
 .tour-grid.mode-360 .tour-card {
@@ -460,7 +459,7 @@ body.comfort-dark .hero-badges strong {
   position: absolute;
   top: 0.75rem;
   background: rgba(255, 255, 255, 0.94);
-  color: #1B281E;
+  color: #3B2418;
   font-size: 0.72rem;
   font-weight: bold;
   padding: 0.3rem 0.65rem;
@@ -478,7 +477,7 @@ body.comfort-dark .hero-badges strong {
   align-items: center;
   gap: 0.35rem;
   background: rgba(255, 255, 255, 0.95);
-  color: #1B281E;
+  color: #3B2418;
   border: 1px solid var(--amber);
   border-radius: 999px;
   padding: 0.25rem 0.6rem;
@@ -492,7 +491,6 @@ body.comfort-dark .hero-badges strong {
 
 .hotspot:hover {
   background: var(--amber);
-  color: #FFFFFF;
   transform: scale(1.06);
 }
 
@@ -514,7 +512,7 @@ body.comfort-dark .hero-badges strong {
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(transparent, rgba(20, 32, 26, 0.92));
+  background: linear-gradient(transparent, rgba(42, 25, 17, 0.92));
   color: #ffffff;
   padding: 1.5rem 1rem 0.85rem;
   display: flex;
@@ -532,7 +530,7 @@ body.comfort-dark .hero-badges strong {
 .tour-overlay-bar p {
   margin: 0;
   font-size: 0.8rem;
-  color: #E9EEE2;
+  color: #F2E8DA;
 }
 
 .tour-detail-drawer {
@@ -752,12 +750,20 @@ legend {
   padding: 0 0.4rem;
 }
 
+body.comfort-dark .faq-trigger::after {
+  color: var(--accent-text);
+}
+
 body.comfort-dark legend {
   color: var(--accent-text);
 }
 
-body.comfort-dark .faq-trigger::after {
-  color: var(--accent-text);
+body.comfort-dark a:focus-visible,
+body.comfort-dark button:focus-visible,
+body.comfort-dark input:focus-visible,
+body.comfort-dark select:focus-visible,
+body.comfort-dark textarea:focus-visible {
+  outline-color: var(--accent-text);
 }
 
 label {
@@ -771,7 +777,7 @@ select,
 textarea {
   width: 100%;
   padding: 0.62rem 0.75rem;
-  border: 1px solid #99846F;
+  border: 1px solid #A08A74;
   border-radius: 8px;
   font: inherit;
   background: var(--bg);
@@ -848,7 +854,7 @@ body.comfort-dark .field-error {
 .faq-trigger::after {
   content: "+";
   font-size: 1.3rem;
-  color: var(--amber);
+  color: var(--teal);
 }
 
 .faq-trigger[aria-expanded="true"]::after {
@@ -865,7 +871,7 @@ body.comfort-dark .field-error {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(14, 22, 17, 0.82);
+  background: rgba(25, 14, 9, 0.82);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -910,7 +916,7 @@ body.comfort-dark .field-error {
   border-radius: 10px;
   border: 1px solid var(--line);
   height: 320px;
-  background: #14201A;
+  background: #1F130C;
 }
 
 .tour-stage img {
@@ -960,9 +966,9 @@ body.comfort-dark .field-error {
 
 /* Animations */
 @keyframes pulseRing {
-  0% { box-shadow: 0 0 0 0 rgba(217, 184, 115, 0.75); }
-  70% { box-shadow: 0 0 0 9px rgba(217, 184, 115, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(217, 184, 115, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(142, 197, 255, 0.75); }
+  70% { box-shadow: 0 0 0 9px rgba(142, 197, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(142, 197, 255, 0); }
 }
 
 @keyframes floatGentle {
