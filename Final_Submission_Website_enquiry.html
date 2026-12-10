@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Submit an online room availability enquiry for Casa Royale Hostel Islamabad.">
+  <title>Enquire | Casa Royale Hostel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
+        <span class="brand-text">
+          <strong>Casa Royale Hostel</strong>
+          <small>F-8/3, Islamabad</small>
+        </span>
+      </a>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="facilities.html">Facilities &amp; Gallery</a></li>
+          <li><a href="rules.html">Rules &amp; FAQs</a></li>
+          <li><a href="enquiry.html" aria-current="page">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-reveal>
+      <span class="eyebrow">Direct Student &amp; Parent Desk</span>
+      <h1>Enquire About a Room</h1>
+      <p>Complete the form below to check room availability and generate an instant enquiry reference ticket.</p>
+
+      <div class="enquiry-layout">
+        <form id="enquiry-form" action="#" method="post" novalidate>
+          <fieldset>
+            <legend>Applicant &amp; Room Preference Details</legend>
+            <p class="form-row">
+              <label for="name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" placeholder="e.g. Hassam Bin Idrees" required minlength="3" maxlength="60">
+              <span class="field-error" id="err-name" aria-live="polite"></span>
+            </p>
+            <p class="form-row">
+              <label for="email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="e.g. student@example.com" required>
+              <span class="field-error" id="err-email" aria-live="polite"></span>
+            </p>
+            <p class="form-row">
+              <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 0300-1234567" required>
+              <span class="field-error" id="err-phone" aria-live="polite"></span>
+            </p>
+            <p class="form-row">
+              <label for="room">Preferred Room Type</label>
+              <select id="room" name="room">
+                <option value="Single room">Single room (From PKR 15,000/mo)</option>
+                <option value="Double-sharing room">Double-sharing room (From PKR 25,000/mo)</option>
+                <option value="Triple-sharing room">Triple-sharing room (From PKR 40,000/mo)</option>
+              </select>
+            </p>
+            <p class="form-row">
+              <label for="msg">Message or Questions <span aria-hidden="true">*</span></label>
+              <textarea id="msg" name="msg" rows="4" placeholder="Mention your university, expected move-in month, or questions..." required minlength="15" maxlength="500"></textarea>
+              <span class="field-error" id="err-msg" aria-live="polite"></span>
+            </p>
+            <button class="btn btn-primary" type="submit">Send Enquiry</button>
+          </fieldset>
+        </form>
+
+        <aside class="ticket-panel" id="ticket-panel" aria-live="polite">
+          <h2>Enquiry Status</h2>
+          <p id="ticket-placeholder">Submit the form to receive an instant reference ticket ID for follow-up with hostel management.</p>
+          <div id="ticket-receipt" class="ticket-receipt" hidden>
+            <span class="ticket-badge">ENQUIRY LOGGED (DEMO)</span>
+            <h3 id="ticket-id">CRH-2026-0000</h3>
+            <p><strong>Applicant:</strong> <span id="t-name"></span></p>
+            <p><strong>Room Tier:</strong> <span id="t-room"></span></p>
+            <p><strong>Contact:</strong> <span id="t-contact"></span></p>
+            <button type="button" class="btn btn-outline btn-sm" id="copy-ticket-btn">Copy Reference ID</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
+      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
+    </div>
+  </footer>
+</body>
+</html>

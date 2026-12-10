@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore attached washrooms, shared kitchen, dining area, laundry, and room photos.">
+  <title>Facilities & Gallery | Casa Royale Hostel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Casa Royale Hostel logo" width="40" height="40">
+        <span class="brand-text">
+          <strong>Casa Royale Hostel</strong>
+          <small>F-8/3, Islamabad</small>
+        </span>
+      </a>
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Toggle comfort theme">Theme</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="rooms.html">Rooms</a></li>
+          <li><a href="facilities.html" aria-current="page">Facilities &amp; Gallery</a></li>
+          <li><a href="rules.html">Rules &amp; FAQs</a></li>
+          <li><a href="enquiry.html">Enquire</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-reveal>
+      <span class="eyebrow">Campus Comfort &amp; Infrastructure</span>
+      <h1>Facilities and Photo Gallery</h1>
+      <h2>Core Hostel Facilities</h2>
+      <ul class="feature-list">
+        <li><strong>Attached Washroom with Every Room:</strong> Modern sanitary fittings, 24/7 water supply, and geyser heating in winter.</li>
+        <li><strong>Shared Kitchen:</strong> Equipped for tea, snacks, and light self-cooking with clean countertops and refrigeration.</li>
+        <li><strong>Dining Area:</strong> Spacious seating hall serving freshly prepared breakfast and dinner.</li>
+        <li><strong>Laundry Room:</strong> Dedicated washing machines and drying racks for residents.</li>
+      </ul>
+    </section>
+
+    <section data-reveal>
+      <h2>Interactive Visual Gallery</h2>
+      <p>Filter between real room photographs, room layout diagrams, and floor plans. Click any card to inspect full size.</p>
+      <div class="gallery-filters" role="group" aria-label="Filter gallery items">
+        <button type="button" class="mode-btn is-active" data-filter="all">All Media (6)</button>
+        <button type="button" class="mode-btn" data-filter="photo">Real Room Photos (2)</button>
+        <button type="button" class="mode-btn" data-filter="diagram">Room Diagrams (3)</button>
+        <button type="button" class="mode-btn" data-filter="plan">Floor Plan (1)</button>
+      </div>
+
+      <div class="cards gallery-grid" id="gallery-grid">
+        <figure class="card gallery-item" data-category="photo">
+          <img src="room-standard.jpg" alt="Standard private room photograph showing bed, window, and study desk" width="400" height="267">
+          <figcaption><strong>Standard Private Room (Photo):</strong> Quiet single-occupancy room with full study desk.</figcaption>
+        </figure>
+        <figure class="card gallery-item" data-category="photo">
+          <img src="room-studio.jpg" alt="Modern single studio photograph with daylight window and ergonomic workspace" width="400" height="400">
+          <figcaption><strong>Modern Single Studio (Photo):</strong> Sunlit studio with ergonomic chair and shelving.</figcaption>
+        </figure>
+        <figure class="card gallery-item" data-category="diagram">
+          <img src="room-single.svg" alt="Single room layout illustration" width="300" height="160">
+          <figcaption><strong>Single Room Schematic:</strong> 1 bed + attached bath layout.</figcaption>
+        </figure>
+        <figure class="card gallery-item" data-category="diagram">
+          <img src="room-double.svg" alt="Double-sharing room layout illustration" width="300" height="160">
+          <figcaption><strong>Double-Sharing Schematic:</strong> 2 beds + dual study stations.</figcaption>
+        </figure>
+        <figure class="card gallery-item" data-category="diagram">
+          <img src="room-triple.svg" alt="Triple-sharing room layout illustration" width="300" height="160">
+          <figcaption><strong>Triple-Sharing Schematic:</strong> 3 beds + spacious shared floor area.</figcaption>
+        </figure>
+        <figure class="card gallery-item" data-category="plan">
+          <img src="room-layout.jpg" alt="Complete hostel floor plan showing rooms and communal areas" width="400" height="280">
+          <figcaption><strong>Hostel Master Floor Plan:</strong> Complete overview of rooms, kitchen, dining, and laundry.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3 id="lightbox-caption">Gallery Preview</h3>
+          <button type="button" class="modal-close" id="close-lightbox" aria-label="Close gallery preview">&times;</button>
+        </div>
+        <img id="lightbox-img" src="room-standard.jpg" alt="Enlarged gallery image">
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Casa Royale Hostel</strong> | House 12, Street 5, F-8/3, Islamabad | Phone: 0300-0000000 | Email: <a href="mailto:casahostel347@gmail.com">casahostel347@gmail.com</a></p>
+      <p>&copy; 2026 Team Nexus (Rohan Salahuddin &amp; Hassam Bin Idrees). Student project for CSC-114, Bahria University Islamabad. Not an official university website.</p>
+    </div>
+  </footer>
+</body>
+</html>
