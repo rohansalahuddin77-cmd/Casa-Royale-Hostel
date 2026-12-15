@@ -82,6 +82,7 @@
           <button type="button" class="mode-btn" data-tour-mode="360" aria-pressed="false">360&deg; Views</button>
           <button type="button" class="mode-btn" data-tour-mode="details" aria-pressed="false">Room Details</button>
         </div>
+        <p class="mode-hint" id="mode-hint" hidden>360&deg; mode: click any room photo (or its &ldquo;360&deg; INTERACTIVE&rdquo; tag) and drag to look around.</p>
       </div>
 
       <div class="tour-grid" id="tour-cards-container">
@@ -188,6 +189,8 @@
         </div>
         <div class="tour-stage" id="tour-stage">
           <img id="modal-room-img" src="room-standard.jpg" alt="3D interactive view of selected hostel room">
+          <div id="pano-view" class="pano-view" role="img" aria-label="360 degree view of the room" hidden></div>
+          <span id="stage-hint" class="stage-hint">Drag to look around</span>
         </div>
         <div class="tour-controls">
           <button type="button" class="btn btn-sm" id="pan-left">Pan Left</button>

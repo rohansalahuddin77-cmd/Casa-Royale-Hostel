@@ -1052,3 +1052,64 @@ body.comfort-dark .field-error {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* 360-degree viewer */
+.tour-stage {
+  position: relative;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.tour-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.tour-stage.is-dragging img {
+  transition: none;
+}
+
+.tour-stage img {
+  pointer-events: none;
+}
+
+.pano-view {
+  width: 100%;
+  height: 100%;
+  background-repeat: repeat-x;
+  background-position: 0 0;
+}
+
+.stage-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 0.7rem;
+  transform: translateX(-50%);
+  background: rgba(59, 36, 24, 0.78);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
+.tour-pill-right {
+  cursor: pointer;
+}
+
+.tour-grid.mode-360 .tour-media {
+  cursor: pointer;
+}
+
+.mode-hint {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+[hidden] {
+  display: none !important;
+}

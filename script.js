@@ -98,54 +98,202 @@ document.addEventListener("DOMContentLoaded", () => {
     standard: {
       title: "Standard Private Room — 3D Walkthrough",
       img: "room-standard.jpg",
+      pano: "room-standard-360.jpg",
       desc: "Private single room (12 ft x 10 ft) with orthopedic single bed, timber study desk, rolling chair, window blind, and attached tiled washroom. Sample rate: PKR 15,000/month."
     },
     studio: {
       title: "Modern Single Studio — 3D Walkthrough",
       img: "room-studio.jpg",
+      pano: "room-studio-360.jpg",
       desc: "Bright single studio (14 ft x 11 ft) with floor-to-ceiling daylight window, ergonomic mesh chair, overhead book shelving, and attached washroom. Sample rate: PKR 18,000/month."
     }
   };
 
-  let panX = 0;
-  let zoomed = false;
+  /* 360-degree viewer: drag to look around.
+     - If room-xxx-360.jpg exists (a 2:1 panorama), it spins like a real 360 view.
+     - Otherwise it falls back to the normal photo with drag-to-pan and zoom. */
+  const stage = document.getElementById("tour-stage");
+  const panoView = document.getElementById("pano-view");
+  const stageHint = document.getElementById("stage-hint");
+  let currentKey = null;
+  let panX = 0, panY = 0, zoomed = false;
+  let panoOn = false, panoLoop = false, panoX = 0, panoY = 0, panoZoom = 2, panoRatio = 2;
+  let autoSpin = false;
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function photoScale() { return zoomed ? 1.8 : 1.12; }
+  function clampPhoto() {
+    if (!stage) return;
+    const sc = photoScale();
+    const maxX = stage.clientWidth * (sc - 1) / (2 * sc);
+    const maxY = stage.clientHeight * (sc - 1) / (2 * sc);
+    panX = Math.max(-maxX, Math.min(maxX, panX));
+    panY = Math.max(-maxY, Math.min(maxY, panY));
+  }
   function applyStageTransform() {
     if (!modalImg) return;
-    const scale = zoomed ? 1.35 : 1.12;
-    modalImg.style.transform = `scale(${scale}) translateX(${panX}px)`;
+    clampPhoto();
+    modalImg.style.transform = `scale(${photoScale()}) translate(${panX}px, ${panY}px)`;
+  }
+
+  function panoSize() {
+    const h = stage.clientHeight * panoZoom;
+    return { w: h * panoRatio, h: h };
+  }
+  function renderPano() {
+    if (!panoOn || !panoView) return;
+    const size = panoSize();
+    const maxY = Math.max(0, size.h - stage.clientHeight);
+    panoY = Math.max(0, Math.min(maxY, panoY));
+    if (!panoLoop) {
+      const maxX = Math.max(0, size.w - stage.clientWidth);
+      panoX = Math.max(0, Math.min(maxX, panoX));
+    }
+    panoView.style.backgroundSize = `${size.w}px ${size.h}px`;
+    panoView.style.backgroundPosition = `${-panoX}px ${-panoY}px`;
+  }
+  function centerPano() {
+    const size = panoSize();
+    panoY = Math.max(0, (size.h - stage.clientHeight) / 2);
+    if (!panoLoop) panoX = Math.max(0, (size.w - stage.clientWidth) / 2);
+  }
+  function setHint(text) { if (stageHint) stageHint.textContent = text; }
+
+  function spinLoop() {
+    if (!autoSpin || !panoOn || !panoLoop || tourModal.hidden) { autoSpin = false; return; }
+    panoX += 0.35;
+    renderPano();
+    requestAnimationFrame(spinLoop);
+  }
+
+  function openTour(key) {
+    const data = roomCatalog[key];
+    if (!data || !tourModal || !stage) return;
+    currentKey = key;
+    autoSpin = false;
+    panoOn = false;
+    modalTitle.textContent = data.title;
+    modalDesc.textContent = data.desc;
+    modalImg.src = data.img;
+    modalImg.hidden = false;
+    if (panoView) panoView.hidden = true;
+    panX = 0; panY = 0; zoomed = false;
+    setHint("Drag to look around");
+    tourModal.hidden = false;
+    applyStageTransform();
+
+    if (data.pano && panoView) {
+      const probe = new Image();
+      probe.onload = () => {
+        if (tourModal.hidden || currentKey !== key) return;
+        panoRatio = probe.naturalWidth / probe.naturalHeight;
+        panoLoop = Math.abs(panoRatio - 2) < 0.15;   // true 360 panoramas are 2:1
+        panoZoom = 2;
+        panoOn = true;
+        panoView.style.backgroundImage = `url("${data.pano}")`;
+        modalImg.hidden = true;
+        panoView.hidden = false;
+        panoX = 0;
+        centerPano();
+        renderPano();
+        setHint(panoLoop ? "360\u00b0 view \u2013 drag to look around" : "Wide view \u2013 drag to look around");
+        if (panoLoop && !reduceMotion) { autoSpin = true; requestAnimationFrame(spinLoop); }
+      };
+      probe.src = data.pano;
+    }
   }
 
   document.querySelectorAll(".open-3d-btn").forEach((btn) => {
+    btn.addEventListener("click", () => openTour(btn.getAttribute("data-room")));
+  });
+
+  /* Clicking the "360 INTERACTIVE" tag (or the photo, in 360 mode) opens the viewer */
+  document.querySelectorAll(".tour-card").forEach((card) => {
+    const key = card.getAttribute("data-room-id");
+    const pill = card.querySelector(".tour-pill-right");
+    if (pill) {
+      pill.setAttribute("role", "button");
+      pill.setAttribute("tabindex", "0");
+      pill.setAttribute("title", "Open 360\u00b0 view");
+      pill.addEventListener("click", () => openTour(key));
+      pill.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openTour(key); }
+      });
+    }
+    const media = card.querySelector(".tour-media");
+    if (media && tourContainer) {
+      media.addEventListener("click", (e) => {
+        if (tourContainer.classList.contains("mode-360") && !e.target.closest(".hotspot, .open-3d-btn")) openTour(key);
+      });
+    }
+  });
+
+  const modeHint = document.getElementById("mode-hint");
+  modeButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const key = btn.getAttribute("data-room");
-      const data = roomCatalog[key];
-      if (!data || !tourModal) return;
-      modalTitle.textContent = data.title;
-      modalImg.src = data.img;
-      modalDesc.textContent = data.desc;
-      panX = 0;
-      zoomed = false;
-      applyStageTransform();
-      tourModal.hidden = false;
+      if (!modeHint) return;
+      const mode = btn.getAttribute("data-tour-mode");
+      modeHint.hidden = mode !== "360";
     });
   });
 
   const closeTourBtn = document.getElementById("close-tour-modal");
   if (closeTourBtn && tourModal) {
-    closeTourBtn.addEventListener("click", () => { tourModal.hidden = true; });
+    closeTourBtn.addEventListener("click", () => { tourModal.hidden = true; autoSpin = false; });
     tourModal.addEventListener("click", (e) => {
-      if (e.target === tourModal) tourModal.hidden = true;
+      if (e.target === tourModal) { tourModal.hidden = true; autoSpin = false; }
     });
+  }
+
+  /* Drag to look around (mouse, touch and pen) */
+  if (stage) {
+    let dragging = false, sx = 0, sy = 0, bx = 0, by = 0;
+    stage.addEventListener("pointerdown", (e) => {
+      dragging = true; autoSpin = false;
+      sx = e.clientX; sy = e.clientY;
+      bx = panoOn ? panoX : panX; by = panoOn ? panoY : panY;
+      stage.classList.add("is-dragging");
+      stage.setPointerCapture(e.pointerId);
+    });
+    stage.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (panoOn) {
+        panoX = bx - dx; panoY = by - dy;
+        renderPano();
+      } else {
+        const sc = photoScale();
+        panX = bx + dx / sc; panY = by + dy / sc;
+        applyStageTransform();
+      }
+    });
+    const stopDrag = () => { dragging = false; stage.classList.remove("is-dragging"); };
+    stage.addEventListener("pointerup", stopDrag);
+    stage.addEventListener("pointercancel", stopDrag);
   }
 
   const panLeft = document.getElementById("pan-left");
   const panRight = document.getElementById("pan-right");
   const zoomToggle = document.getElementById("zoom-toggle");
   const resetView = document.getElementById("reset-view");
-  if (panLeft) panLeft.addEventListener("click", () => { panX = Math.max(panX - 28, -70); applyStageTransform(); });
-  if (panRight) panRight.addEventListener("click", () => { panX = Math.min(panX + 28, 70); applyStageTransform(); });
-  if (zoomToggle) zoomToggle.addEventListener("click", () => { zoomed = !zoomed; applyStageTransform(); });
-  if (resetView) resetView.addEventListener("click", () => { panX = 0; zoomed = false; applyStageTransform(); });
+  if (panLeft) panLeft.addEventListener("click", () => {
+    autoSpin = false;
+    if (panoOn) { panoX -= 140; renderPano(); } else { panX += 28; applyStageTransform(); }
+  });
+  if (panRight) panRight.addEventListener("click", () => {
+    autoSpin = false;
+    if (panoOn) { panoX += 140; renderPano(); } else { panX -= 28; applyStageTransform(); }
+  });
+  if (zoomToggle) zoomToggle.addEventListener("click", () => {
+    autoSpin = false;
+    if (panoOn) { panoZoom = panoZoom === 2 ? 3 : 2; centerPano(); renderPano(); }
+    else { zoomed = !zoomed; applyStageTransform(); }
+  });
+  if (resetView) resetView.addEventListener("click", () => {
+    autoSpin = false;
+    if (panoOn) { panoZoom = 2; panoX = 0; centerPano(); renderPano(); }
+    else { panX = 0; panY = 0; zoomed = false; applyStageTransform(); }
+  });
 
   /* ------------------------------------------------------------------------
      4. About Page Floor Plan Zone Switcher
